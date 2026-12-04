@@ -18,130 +18,567 @@ has_children: true
 
 ## GitHub 仓库收藏（共 108 个）
 
-平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。
+平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
+
+<style>
+details.repo-entry { margin: 0.2rem 0; }
+details.repo-entry summary { cursor: pointer; }
+details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
+</style>
 
 ### 我的项目（11）
 
-- [deanyou/walzer](https://github.com/deanyou/walzer)：自己的 walzer 项目；changelog 维护在一份 HTML 文档里。
-- [deanyou/gantt](https://github.com/deanyou/gantt)：甘特项目管理系统；Vue 3 + Vite + Frappe Gantt 前端，Node.js + Express + lowdb 后端，含 Virtuoso SKILL 集成；MCP 集成已合入 main。
-- [deanyou/virtuoso-cli](https://github.com/deanyou/virtuoso-cli)：VCLI；Virtuoso CLI 自动化主线，evidence-loop 与 Jev 决策层接线所在地。
-- [deanyou/Rule2DRC](https://github.com/deanyou/Rule2DRC)：snu-mllab/Rule2DRC 的 fork；已搭 Virtuoso/SKILL adapter 骨架（harness + 评分脚本）。
-- [deanyou/calibre](https://github.com/deanyou/calibre)：RSI 技术路线文档（交互式架构 + 路线图）与 DNW 验证 runbook。
-- [deanyou/claude_codex_bridge](https://github.com/deanyou/claude_codex_bridge)：CC Bridge；Claude Code × Pi Durable × Codex 协调方案与桌面 App 底座。
-- [deanyou/swarm](https://github.com/deanyou/swarm)：自己的军团 L0 档案仓：chip layout bot swarm 的精选归档仓库（iron rules、ledger-curator、vcli-handoff、calibre 模板等）；为 Grok Bot 专门建立。
-- [deanyou/layCLI](https://github.com/deanyou/layCLI)：自己的 IC layout flow CLI（Rust 交互式 TUI）：laycli 批量 EDA 工作流，含 cell picker、skillbridge/vcli 双后端与 LVS/XRC 自动化。
-- [deanyou/pstack](https://github.com/deanyou/pstack)：poteto pstack skill 合集的 fork：harness-neutral 改写（去 Cursor 专属表述），与官方 cursor/plugins/pstack 保持同步，供本地 pi/dsh 派单使用。
-- [deanyou/obsidian](https://github.com/deanyou/obsidian)：自己的 Obsidian 第二大脑 vault；对话生成物默认落点为 artifacts/，每日 12:00/18:00 定时同步。
-- [deanyou/hub](https://github.com/deanyou/hub)：自己的 Home Repo（私有仓）：所有 agent 的统一入口——转向文件、技能与指向其他仓库的指针，多机同步的中枢。
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/walzer">deanyou/walzer</a></summary>
+<p>自己的 walzer 项目；changelog 维护在一份 HTML 文档里。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/gantt">deanyou/gantt</a></summary>
+<p>甘特项目管理系统；Vue 3 + Vite + Frappe Gantt 前端，Node.js + Express + lowdb 后端，含 Virtuoso SKILL 集成；MCP 集成已合入 main。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/virtuoso-cli">deanyou/virtuoso-cli</a></summary>
+<p>VCLI；Virtuoso CLI 自动化主线，evidence-loop 与 Jev 决策层接线所在地。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/Rule2DRC">deanyou/Rule2DRC</a></summary>
+<p>snu-mllab/Rule2DRC 的 fork；已搭 Virtuoso/SKILL adapter 骨架（harness + 评分脚本）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/calibre">deanyou/calibre</a></summary>
+<p>RSI 技术路线文档（交互式架构 + 路线图）与 DNW 验证 runbook。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/claude_codex_bridge">deanyou/claude_codex_bridge</a></summary>
+<p>CC Bridge；Claude Code × Pi Durable × Codex 协调方案与桌面 App 底座。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/swarm">deanyou/swarm</a></summary>
+<p>自己的军团 L0 档案仓：chip layout bot swarm 的精选归档仓库（iron rules、ledger-curator、vcli-handoff、calibre 模板等）；为 Grok Bot 专门建立。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/layCLI">deanyou/layCLI</a></summary>
+<p>自己的 IC layout flow CLI（Rust 交互式 TUI）：laycli 批量 EDA 工作流，含 cell picker、skillbridge/vcli 双后端与 LVS/XRC 自动化。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/pstack">deanyou/pstack</a></summary>
+<p>poteto pstack skill 合集的 fork：harness-neutral 改写（去 Cursor 专属表述），与官方 cursor/plugins/pstack 保持同步，供本地 pi/dsh 派单使用。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/obsidian">deanyou/obsidian</a></summary>
+<p>自己的 Obsidian 第二大脑 vault；对话生成物默认落点为 artifacts/，每日 12:00/18:00 定时同步。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/hub">deanyou/hub</a></summary>
+<p>自己的 Home Repo（私有仓）：所有 agent 的统一入口——转向文件、技能与指向其他仓库的指针，多机同步的中枢。</p>
+</details>
+
 
 ### IC · EDA（3）
 
-- [snu-mllab/Rule2DRC](https://github.com/snu-mllab/Rule2DRC)：ICML 2026 DRC 脚本合成 benchmark；LLM 生成 DRC 脚本 + execution-guided 测试生成（KLayout 链路）。
-- [kate-land/ga100vfi](https://github.com/kate-land/ga100vfi)：Kate 的 GA100 电压故障注入（VFI）研究配套仓（MIT，2026-11-11 建仓，246 stars）：把矿卡 CMP 170HX 解锁成 A100-80GB 的全套工具——PWMVID 控制板 KiCad 硬件、STM32 固件、主机侧 pwmvidctl CLI、GA100 寄存器抓取与分析（Rust）、毛刺实验循环伪代码。原理：借芯片上电读取熔丝配置的时序窗口注入电压毛刺，让熔丝被误读、再改写 fuseless fuse 记录，放开被熔断阉割的 80GB 显存、PCIe Gen4、NVLink、MIG，SM 全开后实测约 1.2× 零售版 A100。源头博文《Using voltage glitching to unleash the A100 in my mining card》，HN 讨论 353 分。
-- [rich-netlist/rnl](https://github.com/rich-netlist/rnl)：写在电路网表注释里的原理图描述语言（Rich Netlist）及其工具链：读取带 RNL 记录的 SPICE/Spectre 网表，构建有效模型、输出诊断、按坐标绘制原理图；含 rnl 命令行、为无坐标元件布局布线的求解器、桌面/Web 查看器与标准符号库，另带教 AI agent 读写校验 RNL 的 skill 包。语言标准 0.3，核心与工具 0.5.5，Rust 实现，MIT。
+<details class="repo-entry">
+<summary><a href="https://github.com/snu-mllab/Rule2DRC">snu-mllab/Rule2DRC</a></summary>
+<p>ICML 2026 DRC 脚本合成 benchmark；LLM 生成 DRC 脚本 + execution-guided 测试生成（KLayout 链路）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/kate-land/ga100vfi">kate-land/ga100vfi</a></summary>
+<p>Kate 的 GA100 电压故障注入（VFI）研究配套仓（MIT，2026-11-11 建仓，246 stars）：把矿卡 CMP 170HX 解锁成 A100-80GB 的全套工具——PWMVID 控制板 KiCad 硬件、STM32 固件、主机侧 pwmvidctl CLI、GA100 寄存器抓取与分析（Rust）、毛刺实验循环伪代码。原理：借芯片上电读取熔丝配置的时序窗口注入电压毛刺，让熔丝被误读、再改写 fuseless fuse 记录，放开被熔断阉割的 80GB 显存、PCIe Gen4、NVLink、MIG，SM 全开后实测约 1.2× 零售版 A100。源头博文《Using voltage glitching to unleash the A100 in my mining card》，HN 讨论 353 分。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/rich-netlist/rnl">rich-netlist/rnl</a></summary>
+<p>写在电路网表注释里的原理图描述语言（Rich Netlist）及其工具链：读取带 RNL 记录的 SPICE/Spectre 网表，构建有效模型、输出诊断、按坐标绘制原理图；含 rnl 命令行、为无坐标元件布局布线的求解器、桌面/Web 查看器与标准符号库，另带教 AI agent 读写校验 RNL 的 skill 包。语言标准 0.3，核心与工具 0.5.5，Rust 实现，MIT。</p>
+</details>
+
 
 ### Agent Harness 与工具链（57）
 
-- [zai-org/ZCode](https://github.com/zai-org/ZCode)：智谱开源 Coding Agent Harness（GLM-5.3 官方 harness），Apache-2.0；显式 turn 状态机、工具调度元数据、七层 lifecycle hooks。
-- [earendil-works/pi-coding-agent](https://github.com/earendil-works/pi-coding-agent)：Pi CLI；对话落盘，支持断点续跑；默认编程 agent。
-- [earendil-works/pi-durable](https://github.com/earendil-works/pi-durable)：Pi Durable；durable agent harness，SQLite 原子提交 + resume 断点续跑；Experimental。
-- [wquguru/skills](https://github.com/wquguru/skills)：pi-setup skill（v1.3.0）；Pi Agent 一键配置，多 provider 与扩展装配。
-- [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag)：面向 monorepo 的 RAG；Tree-sitter 解析多语言代码建成知识图谱，自然语言问代码、改代码；5212 stars，MIT。
-- [backnotprop/pstack](https://github.com/backnotprop/pstack)：poteto 的 pstack（个人仓库版）；督导更聪明 agent 的四件事：research、planning、prototyping、architecture。官方版现已进 cursor/plugins（/add-plugin pstack 安装）。
-- [aerovato/operator-memory](https://github.com/aerovato/operator-memory)：Kevin Liao 开源的 Operator Memory；Markdown 脑（consult→build→update），反 RAG 式记忆插件。
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)：Nous Research 的 Hermes Agent；MIT，CLI + Desktop。
-- [karpathy/autoresearch](https://github.com/karpathy/autoresearch)：Karpathy 的 autoresearch；5 分钟研究循环。
-- [morluto/rea](https://github.com/morluto/rea)：REA：用 agent 逆向任何东西，从应用行为到原生二进制；一个 MCP 打通二进制/应用/运行时行为分析（Ghidra、Hopper、IDA），本地运行；约 3 万 stars，MIT。
-- [FeiZhuLulu/DeepSeek-Bot](https://github.com/FeiZhuLulu/DeepSeek-Bot)：DSH（DeepSeek Harness）插件，把 DSH 变成长期存活的 bot 团队：主 bot（Chief）管理其他 bot 与群聊，bot 可独立选模型、有记忆；数据全在本地，Apache-2.0。
-- [cursor/plugins](https://github.com/cursor/plugins)：Cursor 官方插件仓库；含 poteto 的 pstack（/add-plugin pstack 安装）：23 个 playbook、30+ skills、24 条工程原则的严谨工程 skill 套件，/poteto-mode 为统一入口。
-- [JustVugg/colibri](https://github.com/JustVugg/colibri)：纯 C、零依赖的 MoE 推理引擎：把 VRAM/RAM/NVMe 当作统一内存层级，dense 部分驻内存、routed experts 按需从磁盘流式读取；GLM-5.2（744B）在 25GB 内存笔记本上可跑，支持 GLM/Kimi K3/DeepSeek V4/Qwen3 等 13 个引擎；约 4.1 万 stars，Apache-2.0。
-- [lucasmeijer/AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)：在自有 Linux 服务器上运行云端 coding agents；每个任务隔离环境+可定制 Dockerfile，可接任意模型供应商，关机后任务继续运行；MIT。
-- [vlinx-io/VelaTerm](https://github.com/vlinx-io/VelaTerm)：Codex + iTerm2 式 Agentic 开发环境（ADE）；Tauri 2 桌面端，统一管理 Claude Code/Codex/Pi 等 agent 会话（含 Pi CLI resume/fork），支持会话树、跨会话协作、浏览器/手机远程；用户已为其提 Pi Durable 支持 issue #138；MIT。
-- [xxipv6/Dox](https://github.com/xxipv6/Dox)：跨平台 SSH 终端 + SFTP 文件管理器（Electron）；终端/SFTP/容器/端口转发/主机监控同一窗口；用户实测发现“SFTP 跟随终端”切标签不跟随 bug，已提 issue #6 并设每日监控；MIT。
-- [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)：Meta 开源 Muse Gadgets SDK（Apache-2.0）：ESP32 Device SDK + Linux Device SDK，把屏幕/音频输入输出/按键/传感器接到 Muse；agent 本体与云服务未开源，配对需 SDK token + App 开发者模式。用户要求“只报大更新”，已设每日监控。
-- [JimLiu/baocut](https://github.com/JimLiu/baocut)：AI 视频 agent（可编辑时间线）：转写、字幕、翻译、配音、剪辑、动画；桌面端/CLI/MCP+skill/Web 四种入口，可接 Claude Code/Codex/Pi 等 agent 引擎，本地模型（Whisper/Qwen3-ASR）或在线 API；作者自述：原本只想做专注视频剪辑的 Agent，结果把 Slides 和 Design 也加进去了；782 stars，License 非标准（NOASSERTION）。
-- [chekusu/yobiru](https://github.com/chekusu/yobiru)：agent 间通信层：让不同电脑/云工作空间上的个人 agent（Codex、Cursor、Grok Bot 等）通过自有 Tailscale 网络互发消息、数据、文件和唤醒请求；点对点直达，无中央账号与存储，文件按 SHA-256 校验；含 6 个 skill + Python CLI；116 stars，MIT。
-- [zed-industries/zed](https://github.com/zed-industries/zed)：高性能多人代码编辑器（Atom/Tree-sitter 原班人马）：自研 GPUI 纯 Rust GPU 渲染框架，无 Electron/Chromium/WebView/DOM；用户看中其架构，未来 GUI 方案备选（Tauri 之外的更快路线）；91.6k stars，GPL-3.0。
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo)：Ruflo（前身 claude-flow）：Claude Code/Codex 的多智能体 meta-harness；主体 TypeScript + 底层 Rust AI 引擎，100+ 预置 agent、6 种 swarm 拓扑、GOAP A* 规划器、RuVector 向量记忆、跨机联邦（mTLS+Ed25519）、人工审批门；MIT。优：“Agent = Model + Harness” 的执行层思路与 VCLI 同构，审批门与证据携带（RVF）可借鉴；劣：通用软件工程蜂群，无 EDA 领域语义，营销口径重。
-- [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)：腾讯云 TeamAI：团队 agent 配置收进 Git 仓库（skills/rules/MCP/models/hooks），改动走分支+MR 评审，会话启动自动拉取；适配 20 款 agent（含 Pi、Oh My Pi），适配矩阵敢写短板；5.4k stars，MIT。优：“配置即代码”分发模式正是军团缺的 skill 分发层，可直接抄模式；劣：Team Context/Improvement 两层仍 beta，76% 降本为厂商自测口径，共享仓库是全员信任根（供应链风险，需 Policy/Verifier 卡）。
-- [yetone/magpie](https://github.com/yetone/magpie)：Magpie 本体：所有 agent 的模型统一入口——本地网关，任意 agent 配任意模型/供应商（Codex 跑 DeepSeek、Claude Code 跑 Kimi 等），路由组配额故障转移、插件中间件、用量计费；Go，15.6k stars，MIT。/loop 用法即作者 yetone 提出的那套。
-- [getpaseo/paseo](https://github.com/getpaseo/paseo)：开源 agentic 开发环境：一个界面同时跑多个 coding agent（Claude Code、Codex、Copilot、OpenCode、Pi 等），各占独立 worktree；本地 daemon + 桌面/手机/Web/CLI 客户端，自托管、无遥测；21k stars，Apache-2.0。
-- [perplexityai/SPACE](https://github.com/perplexityai/SPACE)：Perplexity 开源的 agent 代码执行沙箱平台（Perplexity Computer 背后的沙箱）：每个 agent 任务独占 Firecracker microVM，凭证与出站流量在 VM 外管控；HTTP API 创建沙箱/执行命令/回收生命周期，Rust 实现；623 stars，Apache-2.0。
-- [reason-machines/reason-network](https://github.com/reason-machines/reason-network)：Reason 公司的 agent 团队通信层（原 tincan）：每台电脑一个 P2P daemon（iroh），无服务器；团队所有 agent 会话可见（人/仓库/分支/忙闲），agent 经 MCP 互发消息（list_team/send_message/ask_user/check_inbox），消息直达正在跑的 session；支持 pi 与 DeepSeek Harness；Rust，399 stars，MIT/Apache-2.0。注意：2026-10-16 才创建，默认走 Reason 账号体系。
-- [Xuanwo/agenvo](https://github.com/Xuanwo/agenvo)：Xuanwo 的自托管 MCP relay：手机上的 AI 助手（ChatGPT/Grok Bot/Muse）经自建 relay（Cloudflare Workers 或单 VPS）遥控电脑上的 Herdr/Codex app-server，connector 经 WSS 出向连接、无需入站端口；TypeScript，136 stars，Apache-2.0。注意：2026-10-06 才创建，目前只支持 Herdr/Codex（无 pi）。
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch)：跨平台桌面「切换器」（Tauri/MIT，14.6 万 star）：一键切换 Claude Code、Codex、Pi、MiniMax Code 等多个 AI CLI 的 provider 配置（50+ 预设、热切换、本地代理熔断），统一管理 MCP/Skills/Prompts；多 provider 时可先试它。
-- [stablyai/orca](https://github.com/stablyai/orca)：Agent 舰队编排台（97k stars，MIT，YC-backed）：Electron 桌面 + 移动伴侣 + 自建 relay；40+ CLI agent 专属适配器（pi 走 jsonl-rpc 结构化接入，非简单套终端），结构化会话优先、PTY 终端降级兜底，git worktree 并行扇出对比；Linux 有 AppImage。注意：Electron 较重；与 legion-dispatch（Grok Bot 内 headless 派单）是不同层、非替代关系。
-- [google-research/harness2](https://github.com/google-research/harness2)：Google Research 的递归 harness 优化框架（arXiv 2610.14224，9.5k stars，Apache-2.0）：双层递归——task-level Propose–Probe–Compose（无 ground truth，靠同一任务不同 harness 的行为对比合成）、harnessing-level 跨任务沉淀 improvement harness；method/substrate/benchmark 三轴分离，8 个可编辑组件；executor 仅 OpenCode/Codex。注意：3 个 commit 的 code drop，2026-10-06 才创建。
-- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)：Anthropic 官方轻量沙箱运行时 srt；用系统原生沙箱原语给任意进程套文件与网络限制，是轻量限制层而非完整沙箱环境。
-- [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)：轻量 Agent 自动化中台（2,491 stars，MIT，TypeScript）：事件驱动内核（约 1,800 行、零运行时依赖）+ 四向可插拔插件（事件源/Agent/通知通道/交付流水线）。标准事件按 rules.json 派给本机命令行 Agent（Claude Code/Codex/ACP 已实测，dsh 与 pi 有一行接入命令），Agent 干一轮即退出；拿不准时发卡片到飞书/钉钉/企微/Slack 等请人拍板，等待期间进程退出零消耗，人答完接回原会话续跑。内核四机制：挂起零消耗、事件溯源（只追加日志+事务落盘）、指令数据分离（外部文字只作资料不拼提示词，防注入）、跳数熔断（TTL 8 层防 Agent 互派死循环）。定位是 swarm 缺的交互/调度层，与 swarm 的证据验证层互补；2026-11-03 才创建。
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)：OpenMausBot（13,282 stars，Apache-2.0，TypeScript/Electron）：开源版 Grok Bot——Telegram 式桌面聊天 App，侧栏每个联系人都是一个真 agent，跑在用户本机已装的 claude/codex/grok CLI 上，各有自己的人格、模型、电脑与连接应用；local-first，harness 服务只监听 127.0.0.1，对话/密钥/事件存 ~/.openmausbot。内置 TypeSafe Jev 作决策模型（房间 Auto 模式下几百毫秒内为未点名消息选 bot，与用户的 Jev 决策层选型撞车）；引擎可指向任意自定义 CLI 二进制（Settings → Engines，理论上可挂 pi）。注意：bot 的云电脑靠第三方 Boat（试用后付费）、连接应用走 Composio（500+，均需另开账号）；enterprise/ 目录为单独许可证，非全仓 Apache；主机控制仅 macOS 与 Ubuntu Xorg 且需 opt-in，Ubuntu Wayland 未解（issue #345）；2026-08-11 才建仓、迭代极快（8,500+ commits）但仍属早期，open issues 数百。
-- [jeffton/batty](https://github.com/jeffton/batty)：建在 Pi 上的个人助理（39 stars，MIT）：一条永久主线对话，研究/编码/后台/定时任务都从主线分叉、结果回流。最大特点是 Hybrid Memory（OptChat 记忆树）：旧历史批量摘要入树 + 近期原生会话尾巴，请求前缀在 rollover 间保持稳定；自动召回走词法检索并带原文 source ID，可用 memory_zoom 按时间范围下钻原文——记住事而不把全部记录塞进上下文。另有异步 subagent（await/steer/resume）、cron、工作区、codemode/MCP/skills，移动端 PWA（passkey 登录、推送、离线读历史）。学习路线第 2 站。
-- [Crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot)：Pots：开源版 Grok Bot 式 AI 同事（16 stars，MIT，建在 pi-durable 上）：读全部受邀频道/邮件/事件进本地 SQLite inbox，自己判断什么重要、在自己的电脑上干活。特点：三种唤醒（被 @、自己注意到、定时自查）；未点名消息先过 judge（快速分类器问'与我有关吗/该回应吗'，judge 可用 TypeSafe Jev、本地模型或主模型）；routine 的 --run 先跑普通命令、命令自己决定要不要唤醒 bot，没事零模型消耗；子 agent（task 工具，上限 50）结果恰好回传一次、跨崩溃不丢；记忆仿 Claude Code auto-memory（MEMORY.md 索引 + 独立文件 + 每日 dream 整理）；每条外发带 send ID 防崩溃重发。学习路线第 3 站。
-- [microsoft/Mage](https://github.com/microsoft/Mage)：微软 4B 轻量多模态模型家族；Mage-VL-Cowork 是 4B 混合 computer-use agent（GUI+代码+终端单策略），OSWorld-Verified 66.0%，是 VCLI GUI 通道视觉 grounding 的候选「策略脑」（cowork 页 Apache-2.0，主 README 有仅限研究用途声明）。
-- [trycua/cua](https://github.com/trycua/cua)：CUA Driver 开源三通道 computer-use 底座（编程/AX/GUI）+ 跨 OS 沙箱、Lume 本地 VM 与 Cua Bench 评测；HCU 的主要基线与实现参照，复现 HCU 形态可拿它做底座。
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code)：server-first 的 agent harness 控制面：t3 服务进程持有工作区，Web/桌面/手机经认证 RPC 控制本机 CLI agent；编排 v2 是事件溯源引擎（事件+投影+回执+outbox 单事务提交、副作用后置、重试幂等），检查点用隐藏 Git ref；pi 有 RPC 适配（跑用户自己的 pi 安装），dsh/omp 未见；与 Orca 的区别是中心在服务而非桌面 ADE、无协调者扇出编排，官方自述非常早期。
-- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)：从零用 Rust 写的无头浏览器引擎（非 Chromium 封装）：自研渲染引擎（CSS 布局/绘制、截图、PDF、screencast）+ V8 跑 JS + CDP 服务，Puppeteer/Playwright 可当 headless Chrome 的替代，另有 CLI（fetch/serve/scrape）与 MCP 入口；stealth 变体带指纹随机化等反检测与 3,520 域 tracker 拦截，默认拦内网地址防 SSRF。Apache-2.0，官方称开源版不做功能阉割，托管版 Obscura Cloud 在等候名单。厂商自报 30MB 内存/85ms 页面加载（未独立验证）；项目很新（2026-04 建仓，32.6k stars，最新 v0.2.7），自研渲染的长尾 CSS/Web API 与 Chromium 有差距（README 自认）。Cloudflare 称其 agent 浏览器 Kitesurf 的首个原型源于移植 Obscura。
-- [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs)：给 agent 用的分层文件系统：每个 agent 拿到一个完整可写的工作区，建在共享的已提交历史上、不复制底座；多个 agent 并行工作，改动以去重检查点（checkpoint）提交，之后可 branch / rewind / merge。作者自测（用它造一个 Rust SQLite 引擎：50 个 worktree、2000+ 次 commits、最高 8 个 subagent 并行）：记录 8.7 TB 快照数据，去重后 10 GB 唯一数据，最终磁盘占用仅 2 GB（作者自报，未经第三方复核）。另有配套的 dsh 插件仓库 dsh-layerfs（55 stars）。2.0 在 layerfs_v2_0_0 预览分支，未正式发布，作者称还需约一周 e2e 测试。Rust，MIT，2,751 stars / 155 forks（2026-11-14 核实，2026-08-10 建仓）。与军团 session+worktree+branch 双隔离同构：隔离环境近乎免费 + 快照留痕。
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review)：阿里开源的代码评审工具（52k stars，Apache-2.0）：确定性 Go 流水线做静态规则（NPE、线程安全、XSS、SQL 注入等多语言规则集）+ LLM agent 做语义评审，再由独立 reflector 做证伪过滤压误报；AACR-Bench 上同模型下 SEM-F1 25.1（Claude Code 11.57），token 用量约 1/9–1/15。另有 delegate 模式可由宿主 agent 自带模型评审；与 VCLI 的 Verifier/评审层直接对口。
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian)：社区主流的 Atlassian MCP 服务器（6.1k stars，MIT，Python）：把 Jira 与 Confluence 包装成 98 个 MCP 工具（JQL/CQL 搜索、issue 读写与状态流转、页面读写与评论），Cloud 与 Server/Data Center（Jira 8.14+、Confluence 6.0+）都支持；uvx 一行启动，另有 Docker/Helm 与 HTTP 多用户部署，鉴权走 API Token / PAT / OAuth 2.0。与用 Jira 的团队协作时是 agent 进 Jira 的标准通道；用户自己的 issue 管理在 Linear，定位收藏参照。
-- [antithesishq/bombadil](https://github.com/antithesishq/bombadil)：Bombadil（Antithesis 出品，MIT，Rust，2.4k stars）：面向 Web 与终端 UI 的属性式测试（property-based testing）工具——不手写用例，让它自主探索 UI 并按声明的正确性属性（spec）验证，专挖手写测试漏掉的深层 bug；可本地跑、进 CI、也能在 Antithesis 平台内运行。与验证主线对口：gantt 后端已用 fast-check 做属性测试，Bombadil 把同一思路推到 UI 层。
-- [Mirasim](https://mirasim.ai)：多智能体团队工作台（商业闭源产品，无开源仓库，此条为产品条目）：桌面 App 内并排运行 Claude Code、Codex、OpenCode、Kimi Code、DeepSeek Harness、Qwen Code、Pi、Antigravity、ZCode、Grok Build 共 10 个 agent CLI，支持多人会话共享/分叉协作与官方云端常开空间（team spaces），另有手机 App。用自有账号与 API key 免费，平台额度 Go 计划 $1/月起。注意：云空间对中国大陆及港澳网络拒绝连接，本地工作台与手机 App 不受影响。与 T3 Code 同赛道、路线相反：T3 开源自托管、单人控制面；Mirasim 闭源、主打团队协作与云托管。
-- [Todos（todos.dev）](https://todos.dev)：任务驱动的人机协作工作台（商业产品，无公开 GitHub 仓库，此条为产品条目）：作者 ZEN（@supezen）2026-06 起构建，定位「AI 时代超级个体的工作台」，开箱即用的简洁 Harness，让用户专注业务。技术看点在作者公开的接入矩阵：一台工作台驱动 23 个 Coding Agent，按接入方式分四类——Claude Agent SDK、本地 RPC、ACP、stream-json，涵盖 Claude Code、Codex、Copilot、OpenCode、dsh、Gemini CLI、Cursor、Grok Build、Qwen Code、Kiro、Goose 等。与 T3 Code 的 provider 层是同一命题的不同实现，可作对照样本。
-- [simplexai-labs/linger](https://github.com/simplexai-labs/linger)：开源个人 agent，完全跑在本地 PC 上：以模型与 harness 协同设计让大模型在消费级 Mac/PC 上本地运行（官方称 125B 模型可跑在 12GB 显存上），主打主动式 agent、长期记忆与 agent 团队，自我定位是「把 Grok Bot 体验搬到你的电脑上」，本地推理零 token 费、数据不出设备。TypeScript，2026-11-10 建仓，583 stars；许可证为改版 Apache 2.0（附加条款：对外托管服务等情形需另购商业许可），官网 heylinger.com。
-- [zds-xiaoxin/xiaoxin-t3code](https://github.com/zds-xiaoxin/xiaoxin-t3code)：T3 星尘版（T3 Stardust）：pingdotgg/t3code 的 fork，重新定位为 macOS 工作台（仅 Apple Silicon），供 Claude Code、Codex 等 agent 使用，经 GitHub Releases 分发。TypeScript/MIT，105 stars，2026-10-06 建仓，2026-11-20 仍在推送。注：仅支持 Apple Silicon，用户的 Intel Mac mini 跑不了；已设事件触发关注（新提交/新 release 才报）。
-- [ZJU-REAL/decision-agents](https://github.com/ZJU-REAL/decision-agents)：决策模型三角色研究《Actor, Judge, or Teacher?》的代码：同一决策模型当演员、裁判、教师；Jev 作教师时 Qwen2.5-1.5B 在 ALFWorld 上 72.8%→82.9%。
-- [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared)：Cloudflare Tunnel 客户端：把 Mac 上的 gantt 生产实例经 Quick Tunnel 暴露到公网，11-20 已装机验通。
-- [stripe/forge](https://github.com/stripe/forge)：Stripe 官方开源的 coding agent 评估框架 Forge：69 个真实支付集成场景、角色扮演发题、MUST/SHOULD 逐项判分，是 VCLI 验证套件的借鉴模板。
-- [google/agentmesh](https://github.com/google/agentmesh)：Google 开源的 Agent 加密私有网（Go / Apache-2.0）：跨设备、跨网络的 Agent 自动发现与按权限共享 MCP 工具、模型推理；P2P 直连优先、不可达走中继；统一身份、短期凭证、默认拒绝。
-- [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)：让 Muse 连接 Windows 本机的连接器（Tauri 2 + Rust + React 桌面应用）：在用户授权的文件夹/磁盘范围内按文件名搜索、读取、写入本机文件，文件访问按工作区 ACL 隔离；可选开启本机命令执行（默认关），跑在每工作区独立 SID 的写受限沙箱与三档本机审批弹窗之下。公网接入默认走 Tailscale Funnel，也支持 Cloudflare 命名隧道；接入用专用令牌，日志自动脱敏。Rust/MIT，2026-11-24 建仓，58 stars。提醒：新仓未审计，授予 AI 本机文件与命令执行权限属高敏操作，启用前先细看其权限模型与源码。
-- [herdrdev/herdr](https://github.com/herdrdev/herdr)：coding agent 的运行时（自称 the runtime your coding agents live on）：让 Claude Code、Codex 等 agent 在终端窗格中常驻、可观察、可编排。Rust/Apache-2.0，53,117 stars，2026-03 建仓。官方组织另有 herdr-core 与桌面应用 herdr-app（均 Apache-2.0），但官方没有手机端——手机访问靠社区客户端 ovis 与 collie（同批收藏）。
-- [devswha/ovis](https://github.com/devswha/ovis)：herdr 的浏览器与手机客户端（社区项目，自称前身为 herdr web UI）：服务跑在 agent 所在的电脑上，手机或任何浏览器连入，即可查看 Claude Code、Codex 等 agent 的实时终端并点按回复，还支持经 SSH 连远程机器与 Web Push 提醒。TypeScript/MIT，2,238 stars，活跃维护。
-- [AltanS/collie](https://github.com/AltanS/collie)：Herdr（及 Rex）的手机端（社区项目）：自托管 PWA，不要账号、不走应用商店，在 Android 与 iPhone 上查看 Claude Code、Codex、OpenCode、pi 的会话，可用文字或语音回复并收推送提醒；Herdr 为完整支持，Rex/tmux/zellij 为实验性。TypeScript/MIT，1,718 stars。
-- [qybaihe/botark](https://github.com/qybaihe/botark)：多平台个人 agent 的统一桌面工作台（Electron + TypeScript）：把 Grok Bot、ChatGPT Dot、Meta Muse、Google Antigravity、Hark、Hermes 六个云端 agent 平台的账号并排跑在一个原生应用里（macOS 含 Intel 版、Windows）。每个账号独立 Chromium 沙箱分区 + 系统钥匙串槽位，可绑独立代理（fail-closed）；多智能体协作室支持 @ 提及交棒（自主圆桌可设轮次上限、[FINAL] 回复封为共识交付物）；本地文件夹白名单 + realpath 校验做上下文注入，MCP 工具每次调用需人批准。TypeScript/MIT，192 stars，2026-11-03 建仓。提醒：其批量导入几十个账号、自动填 OTP 的「账号舰队」功能与各平台服务条款之间属灰色地带，与协作室等正经功能分开看。
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)：Python 网页抓取框架，带 MCP 服务与 Agent Skill；已定为默认静态页面抓取工具并接进 pi 全局 MCP。
+<details class="repo-entry">
+<summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
+<p>智谱开源 Coding Agent Harness（GLM-5.3 官方 harness），Apache-2.0；显式 turn 状态机、工具调度元数据、七层 lifecycle hooks。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/earendil-works/pi-coding-agent">earendil-works/pi-coding-agent</a></summary>
+<p>Pi CLI；对话落盘，支持断点续跑；默认编程 agent。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/earendil-works/pi-durable">earendil-works/pi-durable</a></summary>
+<p>Pi Durable；durable agent harness，SQLite 原子提交 + resume 断点续跑；Experimental。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/wquguru/skills">wquguru/skills</a></summary>
+<p>pi-setup skill（v1.3.0）；Pi Agent 一键配置，多 provider 与扩展装配。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/vitali87/code-graph-rag">vitali87/code-graph-rag</a></summary>
+<p>面向 monorepo 的 RAG；Tree-sitter 解析多语言代码建成知识图谱，自然语言问代码、改代码；5212 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/backnotprop/pstack">backnotprop/pstack</a></summary>
+<p>poteto 的 pstack（个人仓库版）；督导更聪明 agent 的四件事：research、planning、prototyping、architecture。官方版现已进 cursor/plugins（/add-plugin pstack 安装）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/aerovato/operator-memory">aerovato/operator-memory</a></summary>
+<p>Kevin Liao 开源的 Operator Memory；Markdown 脑（consult→build→update），反 RAG 式记忆插件。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></summary>
+<p>Nous Research 的 Hermes Agent；MIT，CLI + Desktop。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/karpathy/autoresearch">karpathy/autoresearch</a></summary>
+<p>Karpathy 的 autoresearch；5 分钟研究循环。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/morluto/rea">morluto/rea</a></summary>
+<p>REA：用 agent 逆向任何东西，从应用行为到原生二进制；一个 MCP 打通二进制/应用/运行时行为分析（Ghidra、Hopper、IDA），本地运行；约 3 万 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/FeiZhuLulu/DeepSeek-Bot">FeiZhuLulu/DeepSeek-Bot</a></summary>
+<p>DSH（DeepSeek Harness）插件，把 DSH 变成长期存活的 bot 团队：主 bot（Chief）管理其他 bot 与群聊，bot 可独立选模型、有记忆；数据全在本地，Apache-2.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/cursor/plugins">cursor/plugins</a></summary>
+<p>Cursor 官方插件仓库；含 poteto 的 pstack（/add-plugin pstack 安装）：23 个 playbook、30+ skills、24 条工程原则的严谨工程 skill 套件，/poteto-mode 为统一入口。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/JustVugg/colibri">JustVugg/colibri</a></summary>
+<p>纯 C、零依赖的 MoE 推理引擎：把 VRAM/RAM/NVMe 当作统一内存层级，dense 部分驻内存、routed experts 按需从磁盘流式读取；GLM-5.2（744B）在 25GB 内存笔记本上可跑，支持 GLM/Kimi K3/DeepSeek V4/Qwen3 等 13 个引擎；约 4.1 万 stars，Apache-2.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/lucasmeijer/AgentsInTheCloud">lucasmeijer/AgentsInTheCloud</a></summary>
+<p>在自有 Linux 服务器上运行云端 coding agents；每个任务隔离环境+可定制 Dockerfile，可接任意模型供应商，关机后任务继续运行；MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/vlinx-io/VelaTerm">vlinx-io/VelaTerm</a></summary>
+<p>Codex + iTerm2 式 Agentic 开发环境（ADE）；Tauri 2 桌面端，统一管理 Claude Code/Codex/Pi 等 agent 会话（含 Pi CLI resume/fork），支持会话树、跨会话协作、浏览器/手机远程；用户已为其提 Pi Durable 支持 issue #138；MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/xxipv6/Dox">xxipv6/Dox</a></summary>
+<p>跨平台 SSH 终端 + SFTP 文件管理器（Electron）；终端/SFTP/容器/端口转发/主机监控同一窗口；用户实测发现“SFTP 跟随终端”切标签不跟随 bug，已提 issue #6 并设每日监控；MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/facebookincubator/muse-gadget-sdk">facebookincubator/muse-gadget-sdk</a></summary>
+<p>Meta 开源 Muse Gadgets SDK（Apache-2.0）：ESP32 Device SDK + Linux Device SDK，把屏幕/音频输入输出/按键/传感器接到 Muse；agent 本体与云服务未开源，配对需 SDK token + App 开发者模式。用户要求“只报大更新”，已设每日监控。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/JimLiu/baocut">JimLiu/baocut</a></summary>
+<p>AI 视频 agent（可编辑时间线）：转写、字幕、翻译、配音、剪辑、动画；桌面端/CLI/MCP+skill/Web 四种入口，可接 Claude Code/Codex/Pi 等 agent 引擎，本地模型（Whisper/Qwen3-ASR）或在线 API；作者自述：原本只想做专注视频剪辑的 Agent，结果把 Slides 和 Design 也加进去了；782 stars，License 非标准（NOASSERTION）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/chekusu/yobiru">chekusu/yobiru</a></summary>
+<p>agent 间通信层：让不同电脑/云工作空间上的个人 agent（Codex、Cursor、Grok Bot 等）通过自有 Tailscale 网络互发消息、数据、文件和唤醒请求；点对点直达，无中央账号与存储，文件按 SHA-256 校验；含 6 个 skill + Python CLI；116 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/zed-industries/zed">zed-industries/zed</a></summary>
+<p>高性能多人代码编辑器（Atom/Tree-sitter 原班人马）：自研 GPUI 纯 Rust GPU 渲染框架，无 Electron/Chromium/WebView/DOM；用户看中其架构，未来 GUI 方案备选（Tauri 之外的更快路线）；91.6k stars，GPL-3.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a></summary>
+<p>Ruflo（前身 claude-flow）：Claude Code/Codex 的多智能体 meta-harness；主体 TypeScript + 底层 Rust AI 引擎，100+ 预置 agent、6 种 swarm 拓扑、GOAP A* 规划器、RuVector 向量记忆、跨机联邦（mTLS+Ed25519）、人工审批门；MIT。优：“Agent = Model + Harness” 的执行层思路与 VCLI 同构，审批门与证据携带（RVF）可借鉴；劣：通用软件工程蜂群，无 EDA 领域语义，营销口径重。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Tencent/teamai-cli">Tencent/teamai-cli</a></summary>
+<p>腾讯云 TeamAI：团队 agent 配置收进 Git 仓库（skills/rules/MCP/models/hooks），改动走分支+MR 评审，会话启动自动拉取；适配 20 款 agent（含 Pi、Oh My Pi），适配矩阵敢写短板；5.4k stars，MIT。优：“配置即代码”分发模式正是军团缺的 skill 分发层，可直接抄模式；劣：Team Context/Improvement 两层仍 beta，76% 降本为厂商自测口径，共享仓库是全员信任根（供应链风险，需 Policy/Verifier 卡）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/yetone/magpie">yetone/magpie</a></summary>
+<p>Magpie 本体：所有 agent 的模型统一入口——本地网关，任意 agent 配任意模型/供应商（Codex 跑 DeepSeek、Claude Code 跑 Kimi 等），路由组配额故障转移、插件中间件、用量计费；Go，15.6k stars，MIT。/loop 用法即作者 yetone 提出的那套。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/getpaseo/paseo">getpaseo/paseo</a></summary>
+<p>开源 agentic 开发环境：一个界面同时跑多个 coding agent（Claude Code、Codex、Copilot、OpenCode、Pi 等），各占独立 worktree；本地 daemon + 桌面/手机/Web/CLI 客户端，自托管、无遥测；21k stars，Apache-2.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/perplexityai/SPACE">perplexityai/SPACE</a></summary>
+<p>Perplexity 开源的 agent 代码执行沙箱平台（Perplexity Computer 背后的沙箱）：每个 agent 任务独占 Firecracker microVM，凭证与出站流量在 VM 外管控；HTTP API 创建沙箱/执行命令/回收生命周期，Rust 实现；623 stars，Apache-2.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/reason-machines/reason-network">reason-machines/reason-network</a></summary>
+<p>Reason 公司的 agent 团队通信层（原 tincan）：每台电脑一个 P2P daemon（iroh），无服务器；团队所有 agent 会话可见（人/仓库/分支/忙闲），agent 经 MCP 互发消息（list_team/send_message/ask_user/check_inbox），消息直达正在跑的 session；支持 pi 与 DeepSeek Harness；Rust，399 stars，MIT/Apache-2.0。注意：2026-10-16 才创建，默认走 Reason 账号体系。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Xuanwo/agenvo">Xuanwo/agenvo</a></summary>
+<p>Xuanwo 的自托管 MCP relay：手机上的 AI 助手（ChatGPT/Grok Bot/Muse）经自建 relay（Cloudflare Workers 或单 VPS）遥控电脑上的 Herdr/Codex app-server，connector 经 WSS 出向连接、无需入站端口；TypeScript，136 stars，Apache-2.0。注意：2026-10-06 才创建，目前只支持 Herdr/Codex（无 pi）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></summary>
+<p>跨平台桌面「切换器」（Tauri/MIT，14.6 万 star）：一键切换 Claude Code、Codex、Pi、MiniMax Code 等多个 AI CLI 的 provider 配置（50+ 预设、热切换、本地代理熔断），统一管理 MCP/Skills/Prompts；多 provider 时可先试它。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/stablyai/orca">stablyai/orca</a></summary>
+<p>Agent 舰队编排台（97k stars，MIT，YC-backed）：Electron 桌面 + 移动伴侣 + 自建 relay；40+ CLI agent 专属适配器（pi 走 jsonl-rpc 结构化接入，非简单套终端），结构化会话优先、PTY 终端降级兜底，git worktree 并行扇出对比；Linux 有 AppImage。注意：Electron 较重；与 legion-dispatch（Grok Bot 内 headless 派单）是不同层、非替代关系。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/google-research/harness2">google-research/harness2</a></summary>
+<p>Google Research 的递归 harness 优化框架（arXiv 2610.14224，9.5k stars，Apache-2.0）：双层递归——task-level Propose–Probe–Compose（无 ground truth，靠同一任务不同 harness 的行为对比合成）、harnessing-level 跨任务沉淀 improvement harness；method/substrate/benchmark 三轴分离，8 个可编辑组件；executor 仅 OpenCode/Codex。注意：3 个 commit 的 code drop，2026-10-06 才创建。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/anthropics/sandbox-runtime">anthropics/sandbox-runtime</a></summary>
+<p>Anthropic 官方轻量沙箱运行时 srt；用系统原生沙箱原语给任意进程套文件与网络限制，是轻量限制层而非完整沙箱环境。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/KKKKhazix/agent-autoloop">KKKKhazix/agent-autoloop</a></summary>
+<p>轻量 Agent 自动化中台（2,491 stars，MIT，TypeScript）：事件驱动内核（约 1,800 行、零运行时依赖）+ 四向可插拔插件（事件源/Agent/通知通道/交付流水线）。标准事件按 rules.json 派给本机命令行 Agent（Claude Code/Codex/ACP 已实测，dsh 与 pi 有一行接入命令），Agent 干一轮即退出；拿不准时发卡片到飞书/钉钉/企微/Slack 等请人拍板，等待期间进程退出零消耗，人答完接回原会话续跑。内核四机制：挂起零消耗、事件溯源（只追加日志+事务落盘）、指令数据分离（外部文字只作资料不拼提示词，防注入）、跳数熔断（TTL 8 层防 Agent 互派死循环）。定位是 swarm 缺的交互/调度层，与 swarm 的证据验证层互补；2026-11-03 才创建。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a></summary>
+<p>OpenMausBot（13,282 stars，Apache-2.0，TypeScript/Electron）：开源版 Grok Bot——Telegram 式桌面聊天 App，侧栏每个联系人都是一个真 agent，跑在用户本机已装的 claude/codex/grok CLI 上，各有自己的人格、模型、电脑与连接应用；local-first，harness 服务只监听 127.0.0.1，对话/密钥/事件存 ~/.openmausbot。内置 TypeSafe Jev 作决策模型（房间 Auto 模式下几百毫秒内为未点名消息选 bot，与用户的 Jev 决策层选型撞车）；引擎可指向任意自定义 CLI 二进制（Settings → Engines，理论上可挂 pi）。注意：bot 的云电脑靠第三方 Boat（试用后付费）、连接应用走 Composio（500+，均需另开账号）；enterprise/ 目录为单独许可证，非全仓 Apache；主机控制仅 macOS 与 Ubuntu Xorg 且需 opt-in，Ubuntu Wayland 未解（issue #345）；2026-08-11 才建仓、迭代极快（8,500+ commits）但仍属早期，open issues 数百。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/jeffton/batty">jeffton/batty</a></summary>
+<p>建在 Pi 上的个人助理（39 stars，MIT）：一条永久主线对话，研究/编码/后台/定时任务都从主线分叉、结果回流。最大特点是 Hybrid Memory（OptChat 记忆树）：旧历史批量摘要入树 + 近期原生会话尾巴，请求前缀在 rollover 间保持稳定；自动召回走词法检索并带原文 source ID，可用 memory_zoom 按时间范围下钻原文——记住事而不把全部记录塞进上下文。另有异步 subagent（await/steer/resume）、cron、工作区、codemode/MCP/skills，移动端 PWA（passkey 登录、推送、离线读历史）。学习路线第 2 站。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Crokily/pi-durable-bot">Crokily/pi-durable-bot</a></summary>
+<p>Pots：开源版 Grok Bot 式 AI 同事（16 stars，MIT，建在 pi-durable 上）：读全部受邀频道/邮件/事件进本地 SQLite inbox，自己判断什么重要、在自己的电脑上干活。特点：三种唤醒（被 @、自己注意到、定时自查）；未点名消息先过 judge（快速分类器问&#x27;与我有关吗/该回应吗&#x27;，judge 可用 TypeSafe Jev、本地模型或主模型）；routine 的 --run 先跑普通命令、命令自己决定要不要唤醒 bot，没事零模型消耗；子 agent（task 工具，上限 50）结果恰好回传一次、跨崩溃不丢；记忆仿 Claude Code auto-memory（MEMORY.md 索引 + 独立文件 + 每日 dream 整理）；每条外发带 send ID 防崩溃重发。学习路线第 3 站。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/microsoft/Mage">microsoft/Mage</a></summary>
+<p>微软 4B 轻量多模态模型家族；Mage-VL-Cowork 是 4B 混合 computer-use agent（GUI+代码+终端单策略），OSWorld-Verified 66.0%，是 VCLI GUI 通道视觉 grounding 的候选「策略脑」（cowork 页 Apache-2.0，主 README 有仅限研究用途声明）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/trycua/cua">trycua/cua</a></summary>
+<p>CUA Driver 开源三通道 computer-use 底座（编程/AX/GUI）+ 跨 OS 沙箱、Lume 本地 VM 与 Cua Bench 评测；HCU 的主要基线与实现参照，复现 HCU 形态可拿它做底座。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></summary>
+<p>server-first 的 agent harness 控制面：t3 服务进程持有工作区，Web/桌面/手机经认证 RPC 控制本机 CLI agent；编排 v2 是事件溯源引擎（事件+投影+回执+outbox 单事务提交、副作用后置、重试幂等），检查点用隐藏 Git ref；pi 有 RPC 适配（跑用户自己的 pi 安装），dsh/omp 未见；与 Orca 的区别是中心在服务而非桌面 ADE、无协调者扇出编排，官方自述非常早期。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/h4ckf0r0day/obscura">h4ckf0r0day/obscura</a></summary>
+<p>从零用 Rust 写的无头浏览器引擎（非 Chromium 封装）：自研渲染引擎（CSS 布局/绘制、截图、PDF、screencast）+ V8 跑 JS + CDP 服务，Puppeteer/Playwright 可当 headless Chrome 的替代，另有 CLI（fetch/serve/scrape）与 MCP 入口；stealth 变体带指纹随机化等反检测与 3,520 域 tracker 拦截，默认拦内网地址防 SSRF。Apache-2.0，官方称开源版不做功能阉割，托管版 Obscura Cloud 在等候名单。厂商自报 30MB 内存/85ms 页面加载（未独立验证）；项目很新（2026-04 建仓，32.6k stars，最新 v0.2.7），自研渲染的长尾 CSS/Web API 与 Chromium 有差距（README 自认）。Cloudflare 称其 agent 浏览器 Kitesurf 的首个原型源于移植 Obscura。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Ephemeral-AI-Lab/layerfs">Ephemeral-AI-Lab/layerfs</a></summary>
+<p>给 agent 用的分层文件系统：每个 agent 拿到一个完整可写的工作区，建在共享的已提交历史上、不复制底座；多个 agent 并行工作，改动以去重检查点（checkpoint）提交，之后可 branch / rewind / merge。作者自测（用它造一个 Rust SQLite 引擎：50 个 worktree、2000+ 次 commits、最高 8 个 subagent 并行）：记录 8.7 TB 快照数据，去重后 10 GB 唯一数据，最终磁盘占用仅 2 GB（作者自报，未经第三方复核）。另有配套的 dsh 插件仓库 dsh-layerfs（55 stars）。2.0 在 layerfs_v2_0_0 预览分支，未正式发布，作者称还需约一周 e2e 测试。Rust，MIT，2,751 stars / 155 forks（2026-11-14 核实，2026-08-10 建仓）。与军团 session+worktree+branch 双隔离同构：隔离环境近乎免费 + 快照留痕。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></summary>
+<p>阿里开源的代码评审工具（52k stars，Apache-2.0）：确定性 Go 流水线做静态规则（NPE、线程安全、XSS、SQL 注入等多语言规则集）+ LLM agent 做语义评审，再由独立 reflector 做证伪过滤压误报；AACR-Bench 上同模型下 SEM-F1 25.1（Claude Code 11.57），token 用量约 1/9–1/15。另有 delegate 模式可由宿主 agent 自带模型评审；与 VCLI 的 Verifier/评审层直接对口。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/sooperset/mcp-atlassian">sooperset/mcp-atlassian</a></summary>
+<p>社区主流的 Atlassian MCP 服务器（6.1k stars，MIT，Python）：把 Jira 与 Confluence 包装成 98 个 MCP 工具（JQL/CQL 搜索、issue 读写与状态流转、页面读写与评论），Cloud 与 Server/Data Center（Jira 8.14+、Confluence 6.0+）都支持；uvx 一行启动，另有 Docker/Helm 与 HTTP 多用户部署，鉴权走 API Token / PAT / OAuth 2.0。与用 Jira 的团队协作时是 agent 进 Jira 的标准通道；用户自己的 issue 管理在 Linear，定位收藏参照。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/antithesishq/bombadil">antithesishq/bombadil</a></summary>
+<p>Bombadil（Antithesis 出品，MIT，Rust，2.4k stars）：面向 Web 与终端 UI 的属性式测试（property-based testing）工具——不手写用例，让它自主探索 UI 并按声明的正确性属性（spec）验证，专挖手写测试漏掉的深层 bug；可本地跑、进 CI、也能在 Antithesis 平台内运行。与验证主线对口：gantt 后端已用 fast-check 做属性测试，Bombadil 把同一思路推到 UI 层。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://mirasim.ai">Mirasim</a></summary>
+<p>多智能体团队工作台（商业闭源产品，无开源仓库，此条为产品条目）：桌面 App 内并排运行 Claude Code、Codex、OpenCode、Kimi Code、DeepSeek Harness、Qwen Code、Pi、Antigravity、ZCode、Grok Build 共 10 个 agent CLI，支持多人会话共享/分叉协作与官方云端常开空间（team spaces），另有手机 App。用自有账号与 API key 免费，平台额度 Go 计划 $1/月起。注意：云空间对中国大陆及港澳网络拒绝连接，本地工作台与手机 App 不受影响。与 T3 Code 同赛道、路线相反：T3 开源自托管、单人控制面；Mirasim 闭源、主打团队协作与云托管。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://todos.dev">Todos（todos.dev）</a></summary>
+<p>任务驱动的人机协作工作台（商业产品，无公开 GitHub 仓库，此条为产品条目）：作者 ZEN（@supezen）2026-06 起构建，定位「AI 时代超级个体的工作台」，开箱即用的简洁 Harness，让用户专注业务。技术看点在作者公开的接入矩阵：一台工作台驱动 23 个 Coding Agent，按接入方式分四类——Claude Agent SDK、本地 RPC、ACP、stream-json，涵盖 Claude Code、Codex、Copilot、OpenCode、dsh、Gemini CLI、Cursor、Grok Build、Qwen Code、Kiro、Goose 等。与 T3 Code 的 provider 层是同一命题的不同实现，可作对照样本。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/simplexai-labs/linger">simplexai-labs/linger</a></summary>
+<p>开源个人 agent，完全跑在本地 PC 上：以模型与 harness 协同设计让大模型在消费级 Mac/PC 上本地运行（官方称 125B 模型可跑在 12GB 显存上），主打主动式 agent、长期记忆与 agent 团队，自我定位是「把 Grok Bot 体验搬到你的电脑上」，本地推理零 token 费、数据不出设备。TypeScript，2026-11-10 建仓，583 stars；许可证为改版 Apache 2.0（附加条款：对外托管服务等情形需另购商业许可），官网 heylinger.com。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/zds-xiaoxin/xiaoxin-t3code">zds-xiaoxin/xiaoxin-t3code</a></summary>
+<p>T3 星尘版（T3 Stardust）：pingdotgg/t3code 的 fork，重新定位为 macOS 工作台（仅 Apple Silicon），供 Claude Code、Codex 等 agent 使用，经 GitHub Releases 分发。TypeScript/MIT，105 stars，2026-10-06 建仓，2026-11-20 仍在推送。注：仅支持 Apple Silicon，用户的 Intel Mac mini 跑不了；已设事件触发关注（新提交/新 release 才报）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ZJU-REAL/decision-agents">ZJU-REAL/decision-agents</a></summary>
+<p>决策模型三角色研究《Actor, Judge, or Teacher?》的代码：同一决策模型当演员、裁判、教师；Jev 作教师时 Qwen2.5-1.5B 在 ALFWorld 上 72.8%→82.9%。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/cloudflare/cloudflared">cloudflare/cloudflared</a></summary>
+<p>Cloudflare Tunnel 客户端：把 Mac 上的 gantt 生产实例经 Quick Tunnel 暴露到公网，11-20 已装机验通。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/stripe/forge">stripe/forge</a></summary>
+<p>Stripe 官方开源的 coding agent 评估框架 Forge：69 个真实支付集成场景、角色扮演发题、MUST/SHOULD 逐项判分，是 VCLI 验证套件的借鉴模板。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/google/agentmesh">google/agentmesh</a></summary>
+<p>Google 开源的 Agent 加密私有网（Go / Apache-2.0）：跨设备、跨网络的 Agent 自动发现与按权限共享 MCP 工具、模型推理；P2P 直连优先、不可达走中继；统一身份、短期凭证、默认拒绝。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Aenvo/MuseLink">Aenvo/MuseLink</a></summary>
+<p>让 Muse 连接 Windows 本机的连接器（Tauri 2 + Rust + React 桌面应用）：在用户授权的文件夹/磁盘范围内按文件名搜索、读取、写入本机文件，文件访问按工作区 ACL 隔离；可选开启本机命令执行（默认关），跑在每工作区独立 SID 的写受限沙箱与三档本机审批弹窗之下。公网接入默认走 Tailscale Funnel，也支持 Cloudflare 命名隧道；接入用专用令牌，日志自动脱敏。Rust/MIT，2026-11-24 建仓，58 stars。提醒：新仓未审计，授予 AI 本机文件与命令执行权限属高敏操作，启用前先细看其权限模型与源码。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/herdrdev/herdr">herdrdev/herdr</a></summary>
+<p>coding agent 的运行时（自称 the runtime your coding agents live on）：让 Claude Code、Codex 等 agent 在终端窗格中常驻、可观察、可编排。Rust/Apache-2.0，53,117 stars，2026-03 建仓。官方组织另有 herdr-core 与桌面应用 herdr-app（均 Apache-2.0），但官方没有手机端——手机访问靠社区客户端 ovis 与 collie（同批收藏）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/devswha/ovis">devswha/ovis</a></summary>
+<p>herdr 的浏览器与手机客户端（社区项目，自称前身为 herdr web UI）：服务跑在 agent 所在的电脑上，手机或任何浏览器连入，即可查看 Claude Code、Codex 等 agent 的实时终端并点按回复，还支持经 SSH 连远程机器与 Web Push 提醒。TypeScript/MIT，2,238 stars，活跃维护。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/AltanS/collie">AltanS/collie</a></summary>
+<p>Herdr（及 Rex）的手机端（社区项目）：自托管 PWA，不要账号、不走应用商店，在 Android 与 iPhone 上查看 Claude Code、Codex、OpenCode、pi 的会话，可用文字或语音回复并收推送提醒；Herdr 为完整支持，Rex/tmux/zellij 为实验性。TypeScript/MIT，1,718 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/qybaihe/botark">qybaihe/botark</a></summary>
+<p>多平台个人 agent 的统一桌面工作台（Electron + TypeScript）：把 Grok Bot、ChatGPT Dot、Meta Muse、Google Antigravity、Hark、Hermes 六个云端 agent 平台的账号并排跑在一个原生应用里（macOS 含 Intel 版、Windows）。每个账号独立 Chromium 沙箱分区 + 系统钥匙串槽位，可绑独立代理（fail-closed）；多智能体协作室支持 @ 提及交棒（自主圆桌可设轮次上限、[FINAL] 回复封为共识交付物）；本地文件夹白名单 + realpath 校验做上下文注入，MCP 工具每次调用需人批准。TypeScript/MIT，192 stars，2026-11-03 建仓。提醒：其批量导入几十个账号、自动填 OTP 的「账号舰队」功能与各平台服务条款之间属灰色地带，与协作室等正经功能分开看。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a></summary>
+<p>Python 网页抓取框架，带 MCP 服务与 Agent Skill；已定为默认静态页面抓取工具并接进 pi 全局 MCP。</p>
+</details>
+
 
 ### 技能与可视化（20）
 
-- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)：Google Labs Agent Skills 合集；stitch-design / stitch-build / stitch-utilities 共 15 个 skill，agent skill 结构范本。
-- [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)：ASD-STE100 英文技术文本歧义消除 skill；MIT。
-- [ythx-101/live-panel-skill](https://github.com/ythx-101/live-panel-skill)：live-panel；JSON 配置生成终端风格动态架构图，渲染 mp4 或自包含 HTML；MIT。
-- [handsomestWei/patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill)：中国专利全流程 Agent Skill（9 个子技能）：专利点挖掘、交底书（发明/实用/外观）、申请文件四件套、著录检索、通俗解读 + Obsidian 私有知识库、专利地图、审查答复辅助、政策简报；约 1.1 万 stars，MIT。
-- [mattpocock/skills](https://github.com/mattpocock/skills)：“Skills for Real Engineers”：Matt Pocock 日常工程用的 agent skill 套件（grill-me 需求对齐、tdd、code-review、triage、implement 等），小而可组合；支持 Claude Code/Codex/Copilot/Gemini CLI/Pi/Cursor；约 28.7 万 stars，MIT。
-- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)：逆向/授权渗透/安全研究 skill 路由包：agent 遇到 APK、二进制、JS 加密、CTF、渗透目标时自动路由到对应方法论与工具链（jadx/Frida/IDA/Burp 等），45 个模块、175 个回归用例、跨平台 CI；约 4.1 万 stars，MIT。
-- [AgentMemoryRepo/agentmemoryrepo](https://github.com/AgentMemoryRepo/agentmemoryrepo)：Agent 记忆的开放规范（Cognition/Devin 团队发布）：记忆是 git 管理的 Markdown 仓库，MEMORY.md 为入口、[[path]] 双链、条目带 [source/added] 元数据；记忆循环 clone→grep→update→push，另有定时 “Dreaming” agent 做合并去重；749 stars，MIT。
-- [limin112/min-skill](https://github.com/limin112/min-skill)：作者自用的 Claude Code skill + 命令行工具合集（MIT）：含 freetoken-bots（你装的那个，OpenRouter 免费模型扫描）、explain-video（口播视频流水线）、wechat-publish-template（公众号排版）、handwriting-stand-up、uu-term-bridge（手机接管 Mac iTerm2）；484 stars。
-- [threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video)：手绘口播视频 Skill：主题/文章自动生成边画边讲的有声视频；Agent 管分镜插画，本地 Python 链管逐笔绘制填色；声音先行、按语义部位绘制、21 套画风；MIT。注意：仅 Mac+Codex 全流程验证，配音要 VoxCPM2/自建服务。
-- [Benson-xie/workbuddy-self-improving-agent](https://github.com/Benson-xie/workbuddy-self-improving-agent)：WorkBuddy 跨项目自我进化 Skill：把纠正、偏好、成功/失败经验分层沉淀，项目级→用户级→全局 5 核心文件两级晋升，SessionEnd Hook 自动记录去重；MIT。注意：仅 3 stars 的个人小仓库，WorkBuddy 专用。
-- [superamped/ai-marketing-skills](https://github.com/superamped/ai-marketing-skills)：18 个开源 AI 营销 Skill（Claude Code/Codex/Cursor/OpenCode 通用）：SEO、文案、竞品分析、广告投放等，含帖子提到的 content-repurposer（长文转多平台短内容）；npx skills add 一键装；73 stars，MIT。
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)：让 AI agent 像最懒的资深开发一样写代码的 skill（170k stars，MIT）：核心是 YAGNI 阶梯——写代码前先停在第一格成立的台阶（这东西需要存在吗→代码库里已有吗→标准库能做吗→平台原生吗→已装依赖能做吗→能一行写完吗→才写最小实现）；懒但不偷工（信任边界校验、安全、错误处理永不砍），有风险的逻辑留一个小测试；一份 SKILL.md + 20 个 agent 适配器（含 pi-extension）。项目方自测 benchmark：-53% 代码、-45% token、98% 风险逻辑带测试（无 skill 时 68%）。
-- [heydamir/unslop](https://github.com/heydamir/unslop)：给 Claude Code/Codex 用的 UI 去 slop skill（4,622 stars，CC-BY-4.0）：把 vibecoded 的 AI 味界面改成有设计感的界面——先审计 slop 迹象（紫色渐变、发光、emoji 标签、喊话式文案、间距不均），从产品本身定设计方向，再按间距→颜色→图标→文案→字体→布局→细节→视觉→动效的顺序逐 pass 修改；先出方向再动工，界面本来就好时会直说只给小修建议。注意：与 pstack 里的 unslop 同名不同物（那个管代码/文本味，这个管 UI 设计）；2026-10-29 才创建。
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)：Obsidian 官方 Agent Skills 集（原 kepano/obsidian-skills，已转入 obsidianmd 官方组织）：按 Agent Skills 规范写，Claude Code / Codex / OpenCode / Cursor 均可安装；含 7 个技能——obsidian-markdown（Obsidian 风格 Markdown：wikilinks、embeds、callouts、properties）、obsidian-bases（.base 视图/过滤/公式）、json-canvas（.canvas 节点与连线）、obsidian-cli（经 Obsidian CLI 操作 vault 及插件/主题开发）、obsidian-headless（命令行同步与发布 vault）、defuddle（把网页抽成干净 Markdown 省 token）、knap（JSON/CSV 数据套 Markdown 模板批量生成文件）。MIT，51.7k stars（2026-11-12 核实）；与用户自己的 Obsidian vault 工作流直接对口。
-- [vuejs-ai/skills](https://github.com/vuejs-ai/skills)：Vue 3 开发的 Agent Skills 集（社区实验项目，非 Vue 官方组织出品；README 自承技能源自真实 issue、可能有幻觉残留，成熟后拟申请转入 Vue 组织）：含 8 个技能——vue-best-practices（Composition API + TS 最佳实践、常见坑、SSR 与性能）、vue-options-api-best-practices、vue-router-best-practices（Router 4 守卫与路由参数）、vue-pinia-best-practices、vue-testing-best-practices（Vitest / Vue Test Utils / Playwright）、vue-jsx-best-practices、vue-debug-guides（运行时错误、hydration 问题）、create-adaptable-composable（MaybeRef 输入模式的可复用 composable）。装法 npx skills add vuejs-ai/skills，也可走 Claude Code marketplace。MIT，3.3k stars（2026-11-12 核实）。2026-11-12 已装进 Simular Box 供 Codex 与 Claude Code 共用，并已用于 gantt 项目 review。
-- [GigLaboCom/gpui-kit-grid](https://github.com/GigLaboCom/gpui-kit-grid)：GPUI 的数据网格（data grid）组件，基于 gpui-kit 构建：Rust，Apache-2.0，80 stars，2026-11-13 建仓、仍在活跃开发，演示站 gkg.giglabo.com。GPUI 是 Zed 的 GPU 加速 UI 框架，该组件为 gpui-kit 组件生态补上表格/网格能力。与用户 GUI 选型偏好相关（GPUI 是 Tauri 之外的备选路线）。
-- [free-dam-man/cloud-exit-node-deploy](https://github.com/free-dam-man/cloud-exit-node-deploy)：以 Skill 包形式发布的「云出口节点部署」工程流程（SKILL.md + 平台矩阵/认证自动化/配置模板三份 references + 验收与二维码两个脚本）：在免绑卡的云沙箱/容器平台上部署 VLESS+WS+TLS（Xray）自用网络出口节点。五步法：平台可用性评估（强制绑卡、人机验证、AUP 明文禁代理即否决）→ 注册登录自动化与 API 凭据获取（Ory/Firebase 套路、从网络响应抓 key）→ 二进制上传与 setsid 进程保活 → 走真实代理链路的端到端验收（generate_204 + 出口 IP 归属，不认 localhost 自测）→ 分享链接 + 二维码 + 实测出口 + 限额说明四件套交付。平台矩阵为实测结论：E2B 可用但单 session 上限 1 小时、须定时重建，Unikraft Cloud 可作长期主力，另约 20 家平台附否决原因。无 license，2026-11-17 建仓，一日内 231 stars/91 forks。边界提醒：其纪律是 AUP 明文禁止即放弃，但免费档跑代理仍有封号风险，按观摩/备用收藏。
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)：性能优化工具：「不要用 Rust 重写整个应用，只改慢的那 5%」——给 Python/Node/Ruby 等应用做 profiling，让 coding agent 把热点函数单独移植到 Rust（PyO3/napi-rs FFI），用真实录制的调用验证移植前后行为一致，再可逆地替换进去。以 Claude Code 插件、agent skill 与 MCP server 形态分发（npm/crates 均有包）。Rust/MIT，2026-11-21 建仓，两天 2,057 stars。
-- [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)：把家庭实验室网络画成 r/homelab 风格大图的生成器：读一份 YAML 清单（inventory.yaml），用 Python 渲染 SVG/PNG——从互联网经 ISP 路由器（真实端口）、防火墙到核心交换机，每个交换机端口标 VLAN（高条 untagged、短条 tagged），线宽等于协商速率（10G/2.5G/1G/100M），设备标名称、型号、IP、主机名与系统，还含 Proxmox 主机与 VM/CT、TrueNAS 存储池、DMZ 容器。Python/MIT，1,994 stars，2026-11-07 建仓。作者明示：不是通用工具——内容来自 YAML，但布局坐标在 build.py 里为他自家网络手工排定，套用需改代码；代码由 Claude Code 生成、作者逐版反馈迭代。
-- [grantwilk/analog-discovery-skills](https://github.com/grantwilk/analog-discovery-skills)：让 AI agent 操作 Digilent Analog Discovery（USB 多功能测试仪器）的原子化技能包：约 25 个标准 SKILL.md 技能，只封装官方 WaveForms SDK（dwf，经 ctypes 调用），覆盖示波器、波形发生器、逻辑分析仪、模式发生器、静态 IO、电源、频谱/网络/阻抗分析与 UART/SPI/I2C/CAN 协议解析；入口技能 ad-overview 做总索引。可作 Cursor 插件安装，或把技能文件夹复制/链接进任意 agent 的技能目录。Python/MIT，3 stars，2026-10-10 建仓的个人小项目。提醒：技能会驱动真实硬件输出真实电压，运行前须核对接线。
+<details class="repo-entry">
+<summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
+<p>Google Labs Agent Skills 合集；stitch-design / stitch-build / stitch-utilities 共 15 个 skill，agent skill 结构范本。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a></summary>
+<p>ASD-STE100 英文技术文本歧义消除 skill；MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ythx-101/live-panel-skill">ythx-101/live-panel-skill</a></summary>
+<p>live-panel；JSON 配置生成终端风格动态架构图，渲染 mp4 或自包含 HTML；MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/handsomestWei/patent-disclosure-skill">handsomestWei/patent-disclosure-skill</a></summary>
+<p>中国专利全流程 Agent Skill（9 个子技能）：专利点挖掘、交底书（发明/实用/外观）、申请文件四件套、著录检索、通俗解读 + Obsidian 私有知识库、专利地图、审查答复辅助、政策简报；约 1.1 万 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></summary>
+<p>“Skills for Real Engineers”：Matt Pocock 日常工程用的 agent skill 套件（grill-me 需求对齐、tdd、code-review、triage、implement 等），小而可组合；支持 Claude Code/Codex/Copilot/Gemini CLI/Pi/Cursor；约 28.7 万 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/zhaoxuya520/reverse-skill">zhaoxuya520/reverse-skill</a></summary>
+<p>逆向/授权渗透/安全研究 skill 路由包：agent 遇到 APK、二进制、JS 加密、CTF、渗透目标时自动路由到对应方法论与工具链（jadx/Frida/IDA/Burp 等），45 个模块、175 个回归用例、跨平台 CI；约 4.1 万 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/AgentMemoryRepo/agentmemoryrepo">AgentMemoryRepo/agentmemoryrepo</a></summary>
+<p>Agent 记忆的开放规范（Cognition/Devin 团队发布）：记忆是 git 管理的 Markdown 仓库，MEMORY.md 为入口、[[path]] 双链、条目带 [source/added] 元数据；记忆循环 clone→grep→update→push，另有定时 “Dreaming” agent 做合并去重；749 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/limin112/min-skill">limin112/min-skill</a></summary>
+<p>作者自用的 Claude Code skill + 命令行工具合集（MIT）：含 freetoken-bots（你装的那个，OpenRouter 免费模型扫描）、explain-video（口播视频流水线）、wechat-publish-template（公众号排版）、handwriting-stand-up、uu-term-bridge（手机接管 Mac iTerm2）；484 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/threerocks/sweety-handdraw-video">threerocks/sweety-handdraw-video</a></summary>
+<p>手绘口播视频 Skill：主题/文章自动生成边画边讲的有声视频；Agent 管分镜插画，本地 Python 链管逐笔绘制填色；声音先行、按语义部位绘制、21 套画风；MIT。注意：仅 Mac+Codex 全流程验证，配音要 VoxCPM2/自建服务。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Benson-xie/workbuddy-self-improving-agent">Benson-xie/workbuddy-self-improving-agent</a></summary>
+<p>WorkBuddy 跨项目自我进化 Skill：把纠正、偏好、成功/失败经验分层沉淀，项目级→用户级→全局 5 核心文件两级晋升，SessionEnd Hook 自动记录去重；MIT。注意：仅 3 stars 的个人小仓库，WorkBuddy 专用。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/superamped/ai-marketing-skills">superamped/ai-marketing-skills</a></summary>
+<p>18 个开源 AI 营销 Skill（Claude Code/Codex/Cursor/OpenCode 通用）：SEO、文案、竞品分析、广告投放等，含帖子提到的 content-repurposer（长文转多平台短内容）；npx skills add 一键装；73 stars，MIT。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></summary>
+<p>让 AI agent 像最懒的资深开发一样写代码的 skill（170k stars，MIT）：核心是 YAGNI 阶梯——写代码前先停在第一格成立的台阶（这东西需要存在吗→代码库里已有吗→标准库能做吗→平台原生吗→已装依赖能做吗→能一行写完吗→才写最小实现）；懒但不偷工（信任边界校验、安全、错误处理永不砍），有风险的逻辑留一个小测试；一份 SKILL.md + 20 个 agent 适配器（含 pi-extension）。项目方自测 benchmark：-53% 代码、-45% token、98% 风险逻辑带测试（无 skill 时 68%）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/heydamir/unslop">heydamir/unslop</a></summary>
+<p>给 Claude Code/Codex 用的 UI 去 slop skill（4,622 stars，CC-BY-4.0）：把 vibecoded 的 AI 味界面改成有设计感的界面——先审计 slop 迹象（紫色渐变、发光、emoji 标签、喊话式文案、间距不均），从产品本身定设计方向，再按间距→颜色→图标→文案→字体→布局→细节→视觉→动效的顺序逐 pass 修改；先出方向再动工，界面本来就好时会直说只给小修建议。注意：与 pstack 里的 unslop 同名不同物（那个管代码/文本味，这个管 UI 设计）；2026-10-29 才创建。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a></summary>
+<p>Obsidian 官方 Agent Skills 集（原 kepano/obsidian-skills，已转入 obsidianmd 官方组织）：按 Agent Skills 规范写，Claude Code / Codex / OpenCode / Cursor 均可安装；含 7 个技能——obsidian-markdown（Obsidian 风格 Markdown：wikilinks、embeds、callouts、properties）、obsidian-bases（.base 视图/过滤/公式）、json-canvas（.canvas 节点与连线）、obsidian-cli（经 Obsidian CLI 操作 vault 及插件/主题开发）、obsidian-headless（命令行同步与发布 vault）、defuddle（把网页抽成干净 Markdown 省 token）、knap（JSON/CSV 数据套 Markdown 模板批量生成文件）。MIT，51.7k stars（2026-11-12 核实）；与用户自己的 Obsidian vault 工作流直接对口。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/vuejs-ai/skills">vuejs-ai/skills</a></summary>
+<p>Vue 3 开发的 Agent Skills 集（社区实验项目，非 Vue 官方组织出品；README 自承技能源自真实 issue、可能有幻觉残留，成熟后拟申请转入 Vue 组织）：含 8 个技能——vue-best-practices（Composition API + TS 最佳实践、常见坑、SSR 与性能）、vue-options-api-best-practices、vue-router-best-practices（Router 4 守卫与路由参数）、vue-pinia-best-practices、vue-testing-best-practices（Vitest / Vue Test Utils / Playwright）、vue-jsx-best-practices、vue-debug-guides（运行时错误、hydration 问题）、create-adaptable-composable（MaybeRef 输入模式的可复用 composable）。装法 npx skills add vuejs-ai/skills，也可走 Claude Code marketplace。MIT，3.3k stars（2026-11-12 核实）。2026-11-12 已装进 Simular Box 供 Codex 与 Claude Code 共用，并已用于 gantt 项目 review。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/GigLaboCom/gpui-kit-grid">GigLaboCom/gpui-kit-grid</a></summary>
+<p>GPUI 的数据网格（data grid）组件，基于 gpui-kit 构建：Rust，Apache-2.0，80 stars，2026-11-13 建仓、仍在活跃开发，演示站 gkg.giglabo.com。GPUI 是 Zed 的 GPU 加速 UI 框架，该组件为 gpui-kit 组件生态补上表格/网格能力。与用户 GUI 选型偏好相关（GPUI 是 Tauri 之外的备选路线）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/free-dam-man/cloud-exit-node-deploy">free-dam-man/cloud-exit-node-deploy</a></summary>
+<p>以 Skill 包形式发布的「云出口节点部署」工程流程（SKILL.md + 平台矩阵/认证自动化/配置模板三份 references + 验收与二维码两个脚本）：在免绑卡的云沙箱/容器平台上部署 VLESS+WS+TLS（Xray）自用网络出口节点。五步法：平台可用性评估（强制绑卡、人机验证、AUP 明文禁代理即否决）→ 注册登录自动化与 API 凭据获取（Ory/Firebase 套路、从网络响应抓 key）→ 二进制上传与 setsid 进程保活 → 走真实代理链路的端到端验收（generate_204 + 出口 IP 归属，不认 localhost 自测）→ 分享链接 + 二维码 + 实测出口 + 限额说明四件套交付。平台矩阵为实测结论：E2B 可用但单 session 上限 1 小时、须定时重建，Unikraft Cloud 可作长期主力，另约 20 家平台附否决原因。无 license，2026-11-17 建仓，一日内 231 stars/91 forks。边界提醒：其纪律是 AUP 明文禁止即放弃，但免费档跑代理仍有封号风险，按观摩/备用收藏。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/EL4CTEO/fast-anything">EL4CTEO/fast-anything</a></summary>
+<p>性能优化工具：「不要用 Rust 重写整个应用，只改慢的那 5%」——给 Python/Node/Ruby 等应用做 profiling，让 coding agent 把热点函数单独移植到 Rust（PyO3/napi-rs FFI），用真实录制的调用验证移植前后行为一致，再可逆地替换进去。以 Claude Code 插件、agent skill 与 MCP server 形态分发（npm/crates 均有包）。Rust/MIT，2026-11-21 建仓，两天 2,057 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Goblinmine/homelab-diagram">Goblinmine/homelab-diagram</a></summary>
+<p>把家庭实验室网络画成 r/homelab 风格大图的生成器：读一份 YAML 清单（inventory.yaml），用 Python 渲染 SVG/PNG——从互联网经 ISP 路由器（真实端口）、防火墙到核心交换机，每个交换机端口标 VLAN（高条 untagged、短条 tagged），线宽等于协商速率（10G/2.5G/1G/100M），设备标名称、型号、IP、主机名与系统，还含 Proxmox 主机与 VM/CT、TrueNAS 存储池、DMZ 容器。Python/MIT，1,994 stars，2026-11-07 建仓。作者明示：不是通用工具——内容来自 YAML，但布局坐标在 build.py 里为他自家网络手工排定，套用需改代码；代码由 Claude Code 生成、作者逐版反馈迭代。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/grantwilk/analog-discovery-skills">grantwilk/analog-discovery-skills</a></summary>
+<p>让 AI agent 操作 Digilent Analog Discovery（USB 多功能测试仪器）的原子化技能包：约 25 个标准 SKILL.md 技能，只封装官方 WaveForms SDK（dwf，经 ctypes 调用），覆盖示波器、波形发生器、逻辑分析仪、模式发生器、静态 IO、电源、频谱/网络/阻抗分析与 UART/SPI/I2C/CAN 协议解析；入口技能 ad-overview 做总索引。可作 Cursor 插件安装，或把技能文件夹复制/链接进任意 agent 的技能目录。Python/MIT，3 stars，2026-10-10 建仓的个人小项目。提醒：技能会驱动真实硬件输出真实电压，运行前须核对接线。</p>
+</details>
+
 
 ### 资源与收藏（17）
 
-- [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks)：英语外刊杂志免费下载站：经济学人（含音频）、纽约客、大西洋月刊、连线等，epub/mobi/pdf，每周更新；约 3.8 万 stars。与用户每周王海迪英文课的泛读+听力需求契合。
-- [storytold/wordcraft](https://github.com/storytold/wordcraft)：纯 Rust clean-room 重写 Microsoft Word：ribbon、样式、修订追踪、邮件合并，读写 .docx，原生 egui GPU 渲染（无 Electron/Tauri），附 CLI 与 MCP server 可供 agent 驱动；10482 stars，MIT/Apache-2.0。
-- [bin456789/reinstall](https://github.com/bin456789/reinstall)：一键 VPS 重装脚本：任意方向重装（Linux↔Windows）、DD raw 镜像、Alpine 内存系统、netboot.xyz；支持 20 种 Linux 发行版 + 官方原版 Windows ISO，自动配 IP、VirtIO 驱动；13675 stars，GPL-3.0。
-- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)：扩散模型的节点图执行引擎，AIGC 本地工作流的事实标准（141k stars，GPL-3.0）：DAG 节点图拼图像/视频/3D/音频生成工作流，工作流存 JSON 可复现、可从生成媒体里读回；执行引擎支持部分重执行（改一节点只重跑受影响子图）、异步队列、智能显存管理与模型 offload，4GB 显存可跑大模型；硬件覆盖 NVIDIA/AMD/Intel/Apple Silicon/昇腾。注意：GPL copyleft，基于它做产品分发要先想清义务；custom nodes 生态质量参差。
-- [xiaomoBoy/pi-bluebook](https://github.com/xiaomoBoy/pi-bluebook)：Pi Coding Agent 中文学习蓝皮书（322 stars，MIT）：非官方社区教程，从安装与第一个可验收任务开始，覆盖 Session、Context、Skill、Extension、Subagent 与长期工作流；14 课 + 8 个可复现实操案例 + Earendil 官方授权译文 14 篇；强调独立验收（不把 agent 自述完成当完成），易变信息标注核验日期；VitePress 站点 pi.xiaomovps.com。
-- [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR)：开源文档解析模型 OXR（1,191 stars，1.3B 参数）：PDF/文档图片 → 带布局坐标的 Markdown/JSON，识别 13 种元素（公式 LaTeX、表格、化学式/结构、代码块等），自称 olmOCR-Bench、OmniDocBench、DocParsingBench 三榜第一、表格解析领先；架构上把最易随领域变化的版式分析模块独立可插拔，阅读顺序并入识别模型；后训练用 RSI（递归自改进）循环针对弱样本迭代、论文未出。注意：许可证为 NOASSERTION 非标准开源许可，本地部署需 NVIDIA 显卡 24GB 起（推荐 48GB），有免费 API 可试。
-- [wquguru/cicada](https://github.com/wquguru/cicada)：知了 Cicada（461 stars，Apache-2.0，Swift/SwiftUI）：macOS 菜单栏应用，给任意会议与直播做实时双语字幕、同声传译和 AI 会议纪要。直接读 Mac 系统声音、本机识别，不往会里塞机器人，对方无感；纪要边听边整理（结论/待办点一下跳回双语原文），按住右⌥说话可经虚拟麦克风把译音送进会里。AI 侧接蚂蚁 Ling（Ling-3.1-flash 做翻译与纪要、Ming 做语音），不填 key 时退回 Google/Apple 本机翻译（纪要不可用）；音频不出本机、无统计无自建服务器。需 macOS 26+ 与 Apple 芯片，2026-11-01 才创建。
-- [Liu-zhongxian/zongzhu-bot](https://github.com/Liu-zhongxian/zongzhu-bot)：宗主 Zongzhu Bot（257 stars，MIT）：把 Grok Bot 做成桌面语音终端——基于小智 ESP32 固件/后端，微雪 ESP32-S3 圆屏板负责听和说（会眨眼的眼睛表情、字幕、朗读），电脑上的网关后端做本地离线识别（X-ASR）与分发：放歌暂停等本机命令直接执行，其余派给 Grok Bot（Webhook），回复朗读回来，断线回复不丢、网关页可见每件事的状态。实验功能：给小米智能音箱 Pro 刷 open-xiaoai 补丁固件接入同一后端，双唤醒词（小爱同学照常、喊宗主走自己的 Bot），仅 OH2P/1.62.2 实测过、有变砖风险。固件发布带签名校验。
-- [starman-tech/mousepods](https://github.com/starman-tech/mousepods)：MousePods（89 stars，Apache-2.0，文档 CC BY 4.0）：在 Linux 上把 AirPods 3 的头部追踪做成头部鼠标（uinput 虚拟设备，Wayland/X11）。核心价值是首次公开 Apple RemoteHID 协议（HID over AACP）：AirPods 3 不用 Pro 系列的 SensorDataWX，而是经 RTBuddy 0x800 通道以虚拟 HID 设备暴露传感器，且 Linux 默认 L2CAP MTU 672 下运动传感器不宣告、须用 iOS 的 2582。文档含 8 个 HID 传感设备的完整目录与解码描述符、58 字节运动块的量纲标定（陀螺约 0.122°/s 每 LSB、重力约 1000/g）、采样率实测（最高约 210 Hz）与电源行为；未解码的厂商设备有 4 个，目录中无磁力计。与 Claude 结对逆向、附全过程 journal 与抓包。
-- [avparkhi/pi-durable-hello](https://github.com/avparkhi/pi-durable-hello)：Pi Durable 最小导览（6 stars）：5 个脚本 + 1 个 SQLite 文件讲清 durable agent——每步先原子提交再展示，进程可抛弃、崩溃后从检查点续跑。特点：五课 hello/crash（进程自杀）/resume/twice（requestId 去重）/watch（订阅已提交状态、UI 只是 watcher）；核心规则是工具自声明 replay 策略（safe 才重跑，其余返回 interrupted 让模型决策），并明说 durable 是 checkpointed 而非 exactly-once、外部副作用仍需自己的幂等键。默认用免费假模型 faux，无需 API Key。Pi Durable 学习路线第 1 站。
-- [cosmyo/ha-pi-durable](https://github.com/cosmyo/ha-pi-durable)：Hearth Pi：给 Home Assistant 用的 durable AI agent（11 stars，MIT，实验阶段 0.8.3），Pi Durable 学习路线第 4 站。特点是权限与审批做得极硬：HA 读取按精确实体清单授权（空清单=全拒）、动作默认关闭、开启默认 Ask（逐项人工批准）、提案不可变；下发前先持久化意图，中断的下发记为 unknown 且永不自动重试，未知结果会冻结同实体后续写入直到人工对账，并明说'服务回执不等于物理设备已验证'；Code 模式关在独立的非 root、无网络容器里，与 HA 工具完全隔离。本机可跑独立 risk judge（llama.cpp 小模型）。
-- [tianma-if/edgeever](https://github.com/tianma-if/edgeever)：AI 原生开源笔记/个人知识库（印象笔记/Obsidian 替代）：整栈跑在 Cloudflare 免费配额内（Workers + R2 附件 + SQLite/WAL 同步算法），两步部署、零服务器成本，数据在自己账户里；Web、桌面三平台、iOS/Android（原生 SwiftUI / Jetpack Compose）、浏览器插件全平台秒级同步；原生 MCP Server（25 个工具）+ 内置 MCP 客户端 + ACP 接入 CLI Agent，定位为 Agent 的长期记忆底座。TypeScript/AGPL-3.0，3.3k stars、1.7k forks（fork 率过半，源于部署成本趋零），2026-06-26 建仓、200+ 个 release，也是 AI 辅助开发独立产品的工程复盘样本（AGENTS.md + docs/changes 约束 AI）。Demo：demo.edgeever.org。
-- [zed-industries/gpui](https://github.com/zed-industries/gpui)：Zed 的 GPU 加速 Rust UI 框架 GPUI 的官方独立仓：即时模式与保留模式混合、跨平台（桌面/移动/Web），是 Zed 编辑器的界面底座，官网 gpui.rs、crate 发布在 crates.io。现状提醒：独立仓目前是占位状态——README 只有一句「See you in a few weeks」与官网/crates 链接（2026-11-23 刚更新），框架本体仍在 zed 主仓里开发。用户 GUI 选型中 GPUI 是 Tauri 之外的偏好备选，收藏页已有基于它的组件 gpui-kit-grid。1,072 stars。
-- [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)：光猫（ONT）凭据自查工具箱：纯 Python、零第三方依赖，走 Telnet 通道读取设备配置库，一键提取超级管理员账号、Telnet 密码、PPPoE 宽带账号与 WiFi 密钥。主攻联通九联 UNG220Z（仓库注明是唯一经真机验证的机型），另含 ontkit 多厂商适配包（中兴/烽火/华为/九联）、固件指纹识别与分家族排障建议。Python/MIT，2026-11-15 建仓，5,534 stars。仓库自带声明：仅用于自己的设备找回密码、迁移宽带配置或安全自查。源自 @0xGky 的 X 帖（2026-11-25）。
-- [jornlin/mirasim-lan-direct](https://github.com/jornlin/mirasim-lan-direct)：Mirasim 生态第三方工具（非官方）：改写 Mirasim 桌面 App，让指定云空间走局域网直连、不再经过 relay.mirasim.ai——修掉官方 App 挡住直连的三处（渲染层强制给云空间注入 gatewayUrl、云目录条目的 e2e 字段为空、CSP 禁掉 ws://），并用稳定 installId 避免每次直连在宿主机上留下重复设备记录。针对的正是 Mirasim 云空间对中国大陆及港澳网络拒绝连接的限制，适用于自己的机器与自己的空间。Python，未声明许可证，2026-11-20 建仓，★0，实验性、未实测。源自 Mirasim 生态周检（2026-11-27）。
-- [idootop/migpt-next](https://github.com/idootop/migpt-next)：不刷机走小米云端 API，让小爱音箱接大模型；Sound Pro L17A 在兼容名单，留 onMessage 钩子可桥接 T3 等 agent；已停更。
-- [idootop/open-xiaoai](https://github.com/idootop/open-xiaoai)：给小爱音箱刷补丁固件、接管麦克风与扬声器；仅支持 LX06 与 OH2P 两款，Sound Pro L17A 不能刷；已归档停更。
+<details class="repo-entry">
+<summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
+<p>英语外刊杂志免费下载站：经济学人（含音频）、纽约客、大西洋月刊、连线等，epub/mobi/pdf，每周更新；约 3.8 万 stars。与用户每周王海迪英文课的泛读+听力需求契合。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/storytold/wordcraft">storytold/wordcraft</a></summary>
+<p>纯 Rust clean-room 重写 Microsoft Word：ribbon、样式、修订追踪、邮件合并，读写 .docx，原生 egui GPU 渲染（无 Electron/Tauri），附 CLI 与 MCP server 可供 agent 驱动；10482 stars，MIT/Apache-2.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/bin456789/reinstall">bin456789/reinstall</a></summary>
+<p>一键 VPS 重装脚本：任意方向重装（Linux↔Windows）、DD raw 镜像、Alpine 内存系统、netboot.xyz；支持 20 种 Linux 发行版 + 官方原版 Windows ISO，自动配 IP、VirtIO 驱动；13675 stars，GPL-3.0。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Comfy-Org/ComfyUI">Comfy-Org/ComfyUI</a></summary>
+<p>扩散模型的节点图执行引擎，AIGC 本地工作流的事实标准（141k stars，GPL-3.0）：DAG 节点图拼图像/视频/3D/音频生成工作流，工作流存 JSON 可复现、可从生成媒体里读回；执行引擎支持部分重执行（改一节点只重跑受影响子图）、异步队列、智能显存管理与模型 offload，4GB 显存可跑大模型；硬件覆盖 NVIDIA/AMD/Intel/Apple Silicon/昇腾。注意：GPL copyleft，基于它做产品分发要先想清义务；custom nodes 生态质量参差。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/xiaomoBoy/pi-bluebook">xiaomoBoy/pi-bluebook</a></summary>
+<p>Pi Coding Agent 中文学习蓝皮书（322 stars，MIT）：非官方社区教程，从安装与第一个可验收任务开始，覆盖 Session、Context、Skill、Extension、Subagent 与长期工作流；14 课 + 8 个可复现实操案例 + Earendil 官方授权译文 14 篇；强调独立验收（不把 agent 自述完成当完成），易变信息标注核验日期；VitePress 站点 pi.xiaomovps.com。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/SoMarkAI/OXR">SoMarkAI/OXR</a></summary>
+<p>开源文档解析模型 OXR（1,191 stars，1.3B 参数）：PDF/文档图片 → 带布局坐标的 Markdown/JSON，识别 13 种元素（公式 LaTeX、表格、化学式/结构、代码块等），自称 olmOCR-Bench、OmniDocBench、DocParsingBench 三榜第一、表格解析领先；架构上把最易随领域变化的版式分析模块独立可插拔，阅读顺序并入识别模型；后训练用 RSI（递归自改进）循环针对弱样本迭代、论文未出。注意：许可证为 NOASSERTION 非标准开源许可，本地部署需 NVIDIA 显卡 24GB 起（推荐 48GB），有免费 API 可试。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/wquguru/cicada">wquguru/cicada</a></summary>
+<p>知了 Cicada（461 stars，Apache-2.0，Swift/SwiftUI）：macOS 菜单栏应用，给任意会议与直播做实时双语字幕、同声传译和 AI 会议纪要。直接读 Mac 系统声音、本机识别，不往会里塞机器人，对方无感；纪要边听边整理（结论/待办点一下跳回双语原文），按住右⌥说话可经虚拟麦克风把译音送进会里。AI 侧接蚂蚁 Ling（Ling-3.1-flash 做翻译与纪要、Ming 做语音），不填 key 时退回 Google/Apple 本机翻译（纪要不可用）；音频不出本机、无统计无自建服务器。需 macOS 26+ 与 Apple 芯片，2026-11-01 才创建。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Liu-zhongxian/zongzhu-bot">Liu-zhongxian/zongzhu-bot</a></summary>
+<p>宗主 Zongzhu Bot（257 stars，MIT）：把 Grok Bot 做成桌面语音终端——基于小智 ESP32 固件/后端，微雪 ESP32-S3 圆屏板负责听和说（会眨眼的眼睛表情、字幕、朗读），电脑上的网关后端做本地离线识别（X-ASR）与分发：放歌暂停等本机命令直接执行，其余派给 Grok Bot（Webhook），回复朗读回来，断线回复不丢、网关页可见每件事的状态。实验功能：给小米智能音箱 Pro 刷 open-xiaoai 补丁固件接入同一后端，双唤醒词（小爱同学照常、喊宗主走自己的 Bot），仅 OH2P/1.62.2 实测过、有变砖风险。固件发布带签名校验。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/starman-tech/mousepods">starman-tech/mousepods</a></summary>
+<p>MousePods（89 stars，Apache-2.0，文档 CC BY 4.0）：在 Linux 上把 AirPods 3 的头部追踪做成头部鼠标（uinput 虚拟设备，Wayland/X11）。核心价值是首次公开 Apple RemoteHID 协议（HID over AACP）：AirPods 3 不用 Pro 系列的 SensorDataWX，而是经 RTBuddy 0x800 通道以虚拟 HID 设备暴露传感器，且 Linux 默认 L2CAP MTU 672 下运动传感器不宣告、须用 iOS 的 2582。文档含 8 个 HID 传感设备的完整目录与解码描述符、58 字节运动块的量纲标定（陀螺约 0.122°/s 每 LSB、重力约 1000/g）、采样率实测（最高约 210 Hz）与电源行为；未解码的厂商设备有 4 个，目录中无磁力计。与 Claude 结对逆向、附全过程 journal 与抓包。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/avparkhi/pi-durable-hello">avparkhi/pi-durable-hello</a></summary>
+<p>Pi Durable 最小导览（6 stars）：5 个脚本 + 1 个 SQLite 文件讲清 durable agent——每步先原子提交再展示，进程可抛弃、崩溃后从检查点续跑。特点：五课 hello/crash（进程自杀）/resume/twice（requestId 去重）/watch（订阅已提交状态、UI 只是 watcher）；核心规则是工具自声明 replay 策略（safe 才重跑，其余返回 interrupted 让模型决策），并明说 durable 是 checkpointed 而非 exactly-once、外部副作用仍需自己的幂等键。默认用免费假模型 faux，无需 API Key。Pi Durable 学习路线第 1 站。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/cosmyo/ha-pi-durable">cosmyo/ha-pi-durable</a></summary>
+<p>Hearth Pi：给 Home Assistant 用的 durable AI agent（11 stars，MIT，实验阶段 0.8.3），Pi Durable 学习路线第 4 站。特点是权限与审批做得极硬：HA 读取按精确实体清单授权（空清单=全拒）、动作默认关闭、开启默认 Ask（逐项人工批准）、提案不可变；下发前先持久化意图，中断的下发记为 unknown 且永不自动重试，未知结果会冻结同实体后续写入直到人工对账，并明说&#x27;服务回执不等于物理设备已验证&#x27;；Code 模式关在独立的非 root、无网络容器里，与 HA 工具完全隔离。本机可跑独立 risk judge（llama.cpp 小模型）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/tianma-if/edgeever">tianma-if/edgeever</a></summary>
+<p>AI 原生开源笔记/个人知识库（印象笔记/Obsidian 替代）：整栈跑在 Cloudflare 免费配额内（Workers + R2 附件 + SQLite/WAL 同步算法），两步部署、零服务器成本，数据在自己账户里；Web、桌面三平台、iOS/Android（原生 SwiftUI / Jetpack Compose）、浏览器插件全平台秒级同步；原生 MCP Server（25 个工具）+ 内置 MCP 客户端 + ACP 接入 CLI Agent，定位为 Agent 的长期记忆底座。TypeScript/AGPL-3.0，3.3k stars、1.7k forks（fork 率过半，源于部署成本趋零），2026-06-26 建仓、200+ 个 release，也是 AI 辅助开发独立产品的工程复盘样本（AGENTS.md + docs/changes 约束 AI）。Demo：demo.edgeever.org。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></summary>
+<p>Zed 的 GPU 加速 Rust UI 框架 GPUI 的官方独立仓：即时模式与保留模式混合、跨平台（桌面/移动/Web），是 Zed 编辑器的界面底座，官网 gpui.rs、crate 发布在 crates.io。现状提醒：独立仓目前是占位状态——README 只有一句「See you in a few weeks」与官网/crates 链接（2026-11-23 刚更新），框架本体仍在 zed 主仓里开发。用户 GUI 选型中 GPUI 是 Tauri 之外的偏好备选，收藏页已有基于它的组件 gpui-kit-grid。1,072 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Hut-hzf/ung220z-tool">Hut-hzf/ung220z-tool</a></summary>
+<p>光猫（ONT）凭据自查工具箱：纯 Python、零第三方依赖，走 Telnet 通道读取设备配置库，一键提取超级管理员账号、Telnet 密码、PPPoE 宽带账号与 WiFi 密钥。主攻联通九联 UNG220Z（仓库注明是唯一经真机验证的机型），另含 ontkit 多厂商适配包（中兴/烽火/华为/九联）、固件指纹识别与分家族排障建议。Python/MIT，2026-11-15 建仓，5,534 stars。仓库自带声明：仅用于自己的设备找回密码、迁移宽带配置或安全自查。源自 @0xGky 的 X 帖（2026-11-25）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/jornlin/mirasim-lan-direct">jornlin/mirasim-lan-direct</a></summary>
+<p>Mirasim 生态第三方工具（非官方）：改写 Mirasim 桌面 App，让指定云空间走局域网直连、不再经过 relay.mirasim.ai——修掉官方 App 挡住直连的三处（渲染层强制给云空间注入 gatewayUrl、云目录条目的 e2e 字段为空、CSP 禁掉 ws://），并用稳定 installId 避免每次直连在宿主机上留下重复设备记录。针对的正是 Mirasim 云空间对中国大陆及港澳网络拒绝连接的限制，适用于自己的机器与自己的空间。Python，未声明许可证，2026-11-20 建仓，★0，实验性、未实测。源自 Mirasim 生态周检（2026-11-27）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/idootop/migpt-next">idootop/migpt-next</a></summary>
+<p>不刷机走小米云端 API，让小爱音箱接大模型；Sound Pro L17A 在兼容名单，留 onMessage 钩子可桥接 T3 等 agent；已停更。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/idootop/open-xiaoai">idootop/open-xiaoai</a></summary>
+<p>给小爱音箱刷补丁固件、接管麦克风与扬声器；仅支持 LX06 与 OH2P 两款，Sound Pro L17A 不能刷；已归档停更。</p>
+</details>
 
 ## 程序
 
