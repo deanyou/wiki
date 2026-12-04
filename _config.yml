@@ -1,0 +1,21 @@
+title: "Dean's Wiki"
+description: "EDA 与版图验证、Agent 工具链的资源与文章"
+
+remote_theme: "pmarsceill/just-the-docs"
+
+search_enabled: true
+heading_anchors: true
+
+back_to_top: true
+back_to_top_text: "回到顶部"
+
+aux_links_in_new_tab: true
+aux_links:
+  "GitHub":
+    - "https://github.com/deanyou"
+
+gh_edit_link: true
+gh_edit_link_text: "在 GitHub 上编辑此页"
+gh_edit_repository: "https://github.com/deanyou/wiki"
+gh_edit_branch: "main"
+gh_edit_view_mode: "tree"
