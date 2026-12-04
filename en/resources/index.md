@@ -146,7 +146,6 @@ The full list of repositories that I collect, grouped by category. The list grow
 
 ## Programs
 
-- [GitHub Repository Collection](github-collection.md): open-source repositories collected in daily work, grouped by section.
 
 ## Books
 

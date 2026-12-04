@@ -145,7 +145,6 @@ has_children: true
 
 ## 程序
 
-- [GitHub 仓库收藏](github-collection.md)：平时随手收录的开源仓库，按分类整理。
 
 ## 书
 
