@@ -2,7 +2,7 @@
 layout: default
 title: Rule2DRC
 parent: EDA 与版图验证
-nav_order: 1
+nav_order: 2
 ---
 
 # Rule2DRC
