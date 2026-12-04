@@ -186,7 +186,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 
 <details class="repo-entry">
 <summary><a href="https://github.com/getpaseo/paseo">getpaseo/paseo</a></summary>
-<p>开源 agentic 开发环境：一个界面同时跑多个 coding agent（Claude Code、Codex、Copilot、OpenCode、Pi 等），各占独立 worktree；本地 daemon + 桌面/手机/Web/CLI 客户端，自托管、无遥测；21k stars，Apache-2.0。</p>
+<p>开源 agentic 开发环境：一个界面同时跑多个 coding agent（Claude Code、Codex、Copilot、OpenCode、Pi 等），各占独立 worktree；本地 daemon + 桌面/手机/Web/CLI 客户端，自托管、无遥测；27k stars，Apache-2.0。</p>
 </details>
 
 <details class="repo-entry">

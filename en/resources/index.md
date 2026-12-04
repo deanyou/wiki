@@ -188,7 +188,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 
 <details class="repo-entry">
 <summary><a href="https://github.com/getpaseo/paseo">getpaseo/paseo</a></summary>
-<p>an open-source agentic development environment: one interface runs many coding agents at once (Claude Code, Codex, Copilot, OpenCode, Pi, and others), each in its own worktree; a local daemon plus desktop, mobile, web, and CLI clients; self-hosted, no telemetry; 21k stars, Apache-2.0.</p>
+<p>an open-source agentic development environment: one interface runs many coding agents at once (Claude Code, Codex, Copilot, OpenCode, Pi, and others), each in its own worktree; a local daemon plus desktop, mobile, web, and CLI clients; self-hosted, no telemetry; 27k stars, Apache-2.0.</p>
 </details>
 
 <details class="repo-entry">
