@@ -1,6 +1,6 @@
 {% if page.url contains '/en/' %}
 <style>
-  .site-nav > .nav-list > .nav-list-item:not(:has(> .nav-list-link[href$="/en/"])) {
+  .site-nav > .nav-list > .nav-list-item:not(:has(> .nav-list-link[href$="/en/"], > .nav-list-link:not([href]))) {
     display: none;
   }
 </style>
