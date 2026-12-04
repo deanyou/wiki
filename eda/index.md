@@ -15,3 +15,4 @@ has_children: true
 
 - [virtuoso-cli（vcli）](virtuoso-cli.md)：从任何地方控制 Cadence Virtuoso 的 Rust CLI 桥。
 - [Rule2DRC](rule2drc.md)：把 DRC 规则文档转成可执行检查的基准与相关工作。
+- [KLayout FIB Tool](klayout-fib-tool.md)：在版图上标注 FIB 切割、连接与探测位置的 KLayout 插件。
