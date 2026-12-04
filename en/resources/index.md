@@ -17,7 +17,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [BPS Wiki](https://bps-space.github.io/): the resource wiki of the BPS.space community. This site copies its form.
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 
-## GitHub Collection (108 repositories)
+## GitHub Collection (101 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -28,17 +28,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </style>
 
 
-### My Projects (11)
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/walzer">deanyou/walzer</a></summary>
-<p>my walzer project; the changelog lives in one HTML document.</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/gantt">deanyou/gantt</a></summary>
-<p>a Gantt project management system. Vue 3 + Vite + Frappe Gantt frontend, Node.js + Express + lowdb backend, with Virtuoso SKILL integration; the MCP integration is merged into main.</p>
-</details>
+### My Projects (4)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/virtuoso-cli">deanyou/virtuoso-cli</a></summary>
@@ -51,38 +41,13 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 <details class="repo-entry">
-<summary><a href="https://github.com/deanyou/calibre">deanyou/calibre</a></summary>
-<p>RSI technical-route documents (interactive architecture + roadmap) and the DNW validation runbook.</p>
-</details>
-
-<details class="repo-entry">
 <summary><a href="https://github.com/deanyou/claude_codex_bridge">deanyou/claude_codex_bridge</a></summary>
 <p>CC Bridge; a Claude Code × Pi Durable × Codex coordination design and a desktop app base.</p>
 </details>
 
 <details class="repo-entry">
-<summary><a href="https://github.com/deanyou/swarm">deanyou/swarm</a></summary>
-<p>my legion L0 archive: a curated archive of the chip layout bot swarm (iron rules, ledger-curator, vcli-handoff, calibre templates); built for Grok Bot.</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/layCLI">deanyou/layCLI</a></summary>
-<p>my IC layout flow CLI (a Rust interactive TUI): batch EDA workflows with a cell picker, skillbridge/vcli dual backends, and LVS/XRC automation.</p>
-</details>
-
-<details class="repo-entry">
 <summary><a href="https://github.com/deanyou/pstack">deanyou/pstack</a></summary>
 <p>my fork of poteto&#x27;s pstack skill set: a harness-neutral rewrite (Cursor-specific wording removed), kept in sync with the official cursor/plugins pstack, used for local pi/dsh dispatch.</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/obsidian">deanyou/obsidian</a></summary>
-<p>my Obsidian second-brain vault; conversation deliverables land in artifacts/ by default, with scheduled sync at 12:00 and 18:00 daily.</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/hub">deanyou/hub</a></summary>
-<p>my Home Repo (private): the single entry point for all agents — orientation files, skills, and pointers to other repositories; the hub of multi-machine sync.</p>
 </details>
 
 

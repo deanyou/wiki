@@ -16,7 +16,7 @@ has_children: true
 - [BPS Wiki](https://bps-space.github.io/)：BPS.space 社区的资源 Wiki，本站的形态就是参考它搭的。
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 
-## GitHub 仓库收藏（共 108 个）
+## GitHub 仓库收藏（共 101 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -26,17 +26,7 @@ details.repo-entry summary { cursor: pointer; }
 details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </style>
 
-### 我的项目（11）
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/walzer">deanyou/walzer</a></summary>
-<p>自己的 walzer 项目；changelog 维护在一份 HTML 文档里。</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/gantt">deanyou/gantt</a></summary>
-<p>甘特项目管理系统；Vue 3 + Vite + Frappe Gantt 前端，Node.js + Express + lowdb 后端，含 Virtuoso SKILL 集成；MCP 集成已合入 main。</p>
-</details>
+### 我的项目（4）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/virtuoso-cli">deanyou/virtuoso-cli</a></summary>
@@ -49,38 +39,13 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 <details class="repo-entry">
-<summary><a href="https://github.com/deanyou/calibre">deanyou/calibre</a></summary>
-<p>RSI 技术路线文档（交互式架构 + 路线图）与 DNW 验证 runbook。</p>
-</details>
-
-<details class="repo-entry">
 <summary><a href="https://github.com/deanyou/claude_codex_bridge">deanyou/claude_codex_bridge</a></summary>
 <p>CC Bridge；Claude Code × Pi Durable × Codex 协调方案与桌面 App 底座。</p>
 </details>
 
 <details class="repo-entry">
-<summary><a href="https://github.com/deanyou/swarm">deanyou/swarm</a></summary>
-<p>自己的军团 L0 档案仓：chip layout bot swarm 的精选归档仓库（iron rules、ledger-curator、vcli-handoff、calibre 模板等）；为 Grok Bot 专门建立。</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/layCLI">deanyou/layCLI</a></summary>
-<p>自己的 IC layout flow CLI（Rust 交互式 TUI）：laycli 批量 EDA 工作流，含 cell picker、skillbridge/vcli 双后端与 LVS/XRC 自动化。</p>
-</details>
-
-<details class="repo-entry">
 <summary><a href="https://github.com/deanyou/pstack">deanyou/pstack</a></summary>
 <p>poteto pstack skill 合集的 fork：harness-neutral 改写（去 Cursor 专属表述），与官方 cursor/plugins/pstack 保持同步，供本地 pi/dsh 派单使用。</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/obsidian">deanyou/obsidian</a></summary>
-<p>自己的 Obsidian 第二大脑 vault；对话生成物默认落点为 artifacts/，每日 12:00/18:00 定时同步。</p>
-</details>
-
-<details class="repo-entry">
-<summary><a href="https://github.com/deanyou/hub">deanyou/hub</a></summary>
-<p>自己的 Home Repo（私有仓）：所有 agent 的统一入口——转向文件、技能与指向其他仓库的指针，多机同步的中枢。</p>
 </details>
 
 
