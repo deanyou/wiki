@@ -1,0 +1,16 @@
+<script>
+  (function () {
+    var p = window.location.pathname;
+    if (p.indexOf('/en/') !== -1 || p.slice(-3) === '/en') {
+      document.documentElement.classList.add('lang-en');
+    }
+  })();
+</script>
+<style>
+  html:not(.lang-en) .site-nav > .nav-list > .nav-list-item:has(> .nav-list-link[href$="/en/"]) {
+    display: none;
+  }
+  html.lang-en .site-nav > .nav-list > .nav-list-item:not(:has(> .nav-list-link[href$="/en/"])) {
+    display: none;
+  }
+</style>
