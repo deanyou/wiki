@@ -7,6 +7,8 @@ nav_order: 1
 
 # virtuoso-cli（vcli）
 
+> English version: [virtuoso-cli (vcli)](../en/eda/virtuoso-cli.md)
+
 从任何地方控制 Cadence Virtuoso 的 Rust CLI 桥，为 AI Agent 和人同时设计。本地或远程、单会话或多实例、SKILL 执行或 GUI 自动化，都走同一套命令。
 
 仓库：[deanyou/virtuoso-cli](https://github.com/deanyou/virtuoso-cli)（MIT，Rust，已发布到 crates.io）

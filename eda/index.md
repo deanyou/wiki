@@ -7,6 +7,8 @@ has_children: true
 
 # EDA 与版图验证
 
+> English version: [EDA & Layout Verification](../en/eda/index.md)
+
 版图验证、DRC/LVS、Virtuoso 与 SKILL 自动化相关的资源与文章。
 
 ## 文章

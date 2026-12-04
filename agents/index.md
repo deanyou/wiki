@@ -7,6 +7,8 @@ has_children: true
 
 # Agent 工具链
 
+> English version: [Agent Tooling](../en/agents/index.md)
+
 Agent harness、任务编排与验证方法相关的资源与文章。
 
 ## 文章

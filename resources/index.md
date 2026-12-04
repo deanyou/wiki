@@ -7,6 +7,8 @@ has_children: true
 
 # 资源收藏
 
+> English version: [Resources](../en/resources/index.md)
+
 书、程序与网页链接的分类收藏。链接直接加到本页对应小节里，一条一行，附一句说明。
 
 ## 网站

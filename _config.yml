@@ -11,6 +11,8 @@ back_to_top_text: "回到顶部"
 
 aux_links_in_new_tab: true
 aux_links:
+  "English":
+    - "https://deanyou.github.io/wiki/en/"
   "GitHub":
     - "https://github.com/deanyou"
 

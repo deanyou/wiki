@@ -6,6 +6,8 @@ nav_order: 1
 
 # Dean's Wiki
 
+> English version: [English](en/index.md)
+
 ## 关于
 
 这个 Wiki 用来沉淀两类东西：值得长期保留的资源链接（程序、书、网页），和自己写的文章与笔记。目前的分类有 EDA 与版图验证、Agent 工具链、资源收藏，分类会随内容增长再加。

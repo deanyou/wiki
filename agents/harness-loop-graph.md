@@ -7,6 +7,8 @@ nav_order: 1
 
 # Harness、Loop 与 Graph
 
+> English version: [Harness, Loop, and Graph](../en/agents/harness-loop-graph.md)
+
 三种组织 agent 的方式，复杂度递增：
 
 - **Harness**：单个 agent 的运行外壳。管工具接入、上下文、权限与证据留存。多数任务到这一层就够了。

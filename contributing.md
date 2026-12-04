@@ -6,6 +6,8 @@ nav_order: 9
 
 # 如何新增一篇文章
 
+> English version: [How to Add an Article](en/contributing.md)
+
 1. Fork 本仓库（只给自己用时可跳过，直接在主仓库改）。
 2. 在对应分类的文件夹里新建 `.md` 文件。分类不存在时，先新建文件夹和分类页。
 3. 文件头部写上 front matter，至少包含标题与所属分类：
