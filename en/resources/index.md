@@ -16,6 +16,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 
 - [BPS Wiki](https://bps-space.github.io/): the resource wiki of the BPS.space community. This site copies its form.
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
+- [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
 ## GitHub Collection (101 repositories)
 

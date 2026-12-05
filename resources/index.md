@@ -15,6 +15,7 @@ has_children: true
 
 - [BPS Wiki](https://bps-space.github.io/)：BPS.space 社区的资源 Wiki，本站的形态就是参考它搭的。
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
+- [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
 ## GitHub 仓库收藏（共 101 个）
 
