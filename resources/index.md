@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 101 个）
+## GitHub 仓库收藏（共 102 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -459,7 +459,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### 资源与收藏（17）
+### 资源与收藏（18）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -544,6 +544,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/idootop/open-xiaoai">idootop/open-xiaoai</a></summary>
 <p>给小爱音箱刷补丁固件、接管麦克风与扬声器；仅支持 LX06 与 OH2P 两款，Sound Pro L17A 不能刷；已归档停更。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/alesha-pro/llm.asm">alesha-pro/llm.asm</a></summary>
+<p>纯汇编的裸机 LLM 推理引擎与可启动 OS：x86-64 NASM + 手写 SM86 SASS，零 C、零 libc、零 CUDA；宣称从 UEFI 直启 RTX 3090 跑 Qwen3.5-35B-A3B（Q4_K_M、64K 上下文、194–226 tok/s），内置 NASM 写的 TCP/IP 栈与 OpenAI 兼容 API。00-engine 约 3.7 MB 汇编、体量真实；但性能与全链路均为作者自述，未见独立复现，待核实。MIT，6.3k stars，2026-11-25 建仓。</p>
 </details>
 
 ## 程序

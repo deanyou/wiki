@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (101 repositories)
+## GitHub Collection (102 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -461,7 +461,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Resources (17)
+### Resources (18)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -548,6 +548,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>it flashes patch firmware onto a Xiaoai speaker and takes over the microphone and speaker; only the LX06 and OH2P models are supported — the Sound Pro L17A cannot be flashed; archived and unmaintained.</p>
 </details>
 
+
+<details class="repo-entry">
+<summary><a href="https://github.com/alesha-pro/llm.asm">alesha-pro/llm.asm</a></summary>
+<p>A bare-metal LLM inference engine and bootable OS in pure assembly: x86-64 NASM plus hand-written SM86 SASS, with zero C, zero libc, and zero CUDA. The author claims it boots an RTX 3090 directly from UEFI and runs Qwen3.5-35B-A3B (Q4_K_M, 64K context, 194-226 tok/s), with a NASM TCP/IP stack and an OpenAI-compatible API. The 00-engine code is about 3.7 MB of assembly, so the volume is real; all performance claims are self-reported, with no independent reproduction known yet. MIT, 6.3k stars, created 2026-11-25.</p>
+</details>
 
 ## Programs
 
