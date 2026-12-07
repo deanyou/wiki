@@ -35,6 +35,10 @@ This site is bilingual. Follow these rules for every new article:
 - Write English in the ASD-STE100 style: short sentences, active voice, one term for one meaning. Do not paraphrase freely; the English text matches the Chinese text.
 - Write each new article in both languages. Update the article lists on the section pages and the resources pages on both sides.
 
+## UI Convention
+
+Before you build UI for this site, read the taste canvas in `taste/wiki/index.html`. The canvas holds values that extract-taste measured from this site. Use its `:root` values, the rules in its header, and the components it rebuilds. Do not start a new palette or a new type scale.
+
 ## Technical Details
 
 - Authors write content in Markdown. Jekyll renders the site. The theme is just-the-docs. GitHub Pages hosts the site.
