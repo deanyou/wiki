@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 102 个）
+## GitHub 仓库收藏（共 103 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -356,7 +356,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### 技能与可视化（20）
+### 技能与可视化（21）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -458,6 +458,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>让 AI agent 操作 Digilent Analog Discovery（USB 多功能测试仪器）的原子化技能包：约 25 个标准 SKILL.md 技能，只封装官方 WaveForms SDK（dwf，经 ctypes 调用），覆盖示波器、波形发生器、逻辑分析仪、模式发生器、静态 IO、电源、频谱/网络/阻抗分析与 UART/SPI/I2C/CAN 协议解析；入口技能 ad-overview 做总索引。可作 Cursor 插件安装，或把技能文件夹复制/链接进任意 agent 的技能目录。Python/MIT，3 stars，2026-10-10 建仓的个人小项目。提醒：技能会驱动真实硬件输出真实电压，运行前须核对接线。</p>
 </details>
 
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ibelick/skills">ibelick/skills</a></summary>
+<p>ibelick 的 agent 技能集（14 个，偏 UI 与设计方向）。代表作 extract-taste：把任何视觉参照（网址、图片、视频、App）先实测、再变成一幅品味画布——配色、字体、字号与招牌元素用真实代码重建，让 agent 照着建；另有 improve-ui、baseline-ui、component-canvas 等。MIT，1.8k stars，2026-11-30 建仓。extract-taste 已装本机（三处技能目录软链）。</p>
+</details>
 
 ### 资源与收藏（18）
 

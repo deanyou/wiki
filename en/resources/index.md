@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (102 repositories)
+## GitHub Collection (103 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -358,7 +358,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (20)
+### Skills & Visualization (21)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -460,6 +460,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>an atomic skill pack that lets an AI agent operate a Digilent Analog Discovery (a USB multi-function test instrument): about 25 standard SKILL.md skills that wrap only the official WaveForms SDK (dwf, called through ctypes), covering the oscilloscope, waveform generator, logic analyzer, pattern generator, static IO, power supply, spectrum/network/impedance analyzers, and UART/SPI/I2C/CAN protocol decoding; the entry skill ad-overview acts as the index. Install it as a Cursor plugin, or copy or link the skill folders into any agent&#x27;s skill directory. Python/MIT, 3 stars, a personal project created 2026-10-10. Caution: the skills drive real hardware with real voltages; check the wiring before a run.</p>
 </details>
 
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ibelick/skills">ibelick/skills</a></summary>
+<p>A set of 14 agent skills by ibelick, focused on UI and design work. The best known skill is extract-taste: it measures any visual reference (a website, image, video, or app) and turns it into a taste canvas — palette, fonts, type scale, and signature elements rebuilt in real code — for an agent to build from. Other skills include improve-ui, baseline-ui, and component-canvas. MIT, 1.8k stars, created 2026-11-30. extract-taste is installed on this machine.</p>
+</details>
 
 ### Resources (18)
 
