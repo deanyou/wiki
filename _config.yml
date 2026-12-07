@@ -2,6 +2,7 @@ title: "Dean's Wiki"
 description: "EDA 与版图验证、Agent 工具链的资源与文章"
 
 remote_theme: "pmarsceill/just-the-docs"
+color_scheme: taste
 
 search_enabled: true
 heading_anchors: true

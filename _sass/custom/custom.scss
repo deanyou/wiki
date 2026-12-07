@@ -1,0 +1,54 @@
+.repo-entry {
+  border-top: 1px solid #eeebee;
+  padding: 0.875rem 0 0.25rem;
+}
+
+.repo-entry summary {
+  margin: -0.25rem -0.5rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+}
+
+.repo-entry summary::-webkit-details-marker {
+  display: none;
+}
+
+.repo-entry summary:hover {
+  background: #ebedf5;
+}
+
+.repo-entry summary:focus-visible {
+  outline: 2px solid #7253ed;
+  outline-offset: 2px;
+}
+
+.repo-entry summary a {
+  color: #7253ed;
+}
+
+.repo-entry p {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #5c5962;
+}
+
+::selection {
+  background: rgba(114, 83, 237, 0.18);
+}
+
+.main-content blockquote {
+  border-left: 3px solid #eeebee;
+  padding-left: 1rem;
+  color: #5c5962;
+}
+
+.main-content :not(pre) > code {
+  background: #ffffff;
+  border: 1px solid #eeebee;
+  border-radius: 4px;
+}
