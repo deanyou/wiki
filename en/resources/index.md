@@ -70,7 +70,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (57)
+### Agent Harnesses & Tooling (58)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -355,6 +355,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a></summary>
 <p>a Python web scraping framework with an MCP service and an Agent Skill; set as my default static-page fetcher and connected into pi&#x27;s global MCP.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/krl-gr/upcomputer">krl-gr/upcomputer</a></summary>
+<p>An open-source fork of T3 Code: one desktop app that runs several coding agents side by side (Claude Code, Codex, and more), turns chats into tasks for background workers, supports bots with long-term memory, and reconnects remotely over Tailscale or SSH; MIT, 370 stars. Trial-installed on the Mac (core-v0.0.41) as a reference for the bot plan.</p>
 </details>
 
 

@@ -68,7 +68,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（57）
+### Agent Harness 与工具链（58）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -353,6 +353,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/D4Vinci/Scrapling">D4Vinci/Scrapling</a></summary>
 <p>Python 网页抓取框架，带 MCP 服务与 Agent Skill；已定为默认静态页面抓取工具并接进 pi 全局 MCP。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/krl-gr/upcomputer">krl-gr/upcomputer</a></summary>
+<p>T3 Code 的开源 fork：一个桌面端同时跑 Claude Code、Codex 等多个 coding agent，聊天转任务由后台 worker 执行、可建带长期记忆的 Bot、支持 Tailscale/SSH 远程接续；MIT，370 stars。用户已在 Mac 上试装 core-v0.0.41，作为 bot 方案的参考。</p>
 </details>
 
 
