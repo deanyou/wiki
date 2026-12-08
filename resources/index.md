@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 104 个）
+## GitHub 仓库收藏（共 105 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -361,7 +361,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### 技能与可视化（21）
+### 技能与可视化（22）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -467,6 +467,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/ibelick/skills">ibelick/skills</a></summary>
 <p>ibelick 的 agent 技能集（14 个，偏 UI 与设计方向）。代表作 extract-taste：把任何视觉参照（网址、图片、视频、App）先实测、再变成一幅品味画布——配色、字体、字号与招牌元素用真实代码重建，让 agent 照着建；另有 improve-ui、baseline-ui、component-canvas 等。MIT，1.8k stars，2026-11-30 建仓。extract-taste 已装本机（三处技能目录软链）。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a></summary>
+<p>面向 AI 编程 agent 的 Rust 工具链技能包 + 零依赖 Node CLI：doctor 体检工具链与 RUSTC_WRAPPER 冲突、audit 12 条规则零编译静态扫描、init 生成严格的 clippy.toml / [lints] / deny.toml，另有构建缓存与 target 目录治理的工具矩阵。MIT，237 stars，2026-12-05 建仓。已在本机 virtuoso-cli 上只读试跑：doctor 事实准确、缺工具如实标 degraded；audit 的测试豁免未生效、分数无区分度，只作规则清单参考。</p>
 </details>
 
 ### 资源与收藏（18）

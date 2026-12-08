@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (104 repositories)
+## GitHub Collection (105 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -363,7 +363,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (21)
+### Skills & Visualization (22)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -469,6 +469,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/ibelick/skills">ibelick/skills</a></summary>
 <p>A set of 14 agent skills by ibelick, focused on UI and design work. The best known skill is extract-taste: it measures any visual reference (a website, image, video, or app) and turns it into a taste canvas — palette, fonts, type scale, and signature elements rebuilt in real code — for an agent to build from. Other skills include improve-ui, baseline-ui, and component-canvas. MIT, 1.8k stars, created 2026-11-30. extract-taste is installed on this machine.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a></summary>
+<p>A Rust toolchain skill pack and zero-dependency Node CLI toolkit for AI coding agents: doctor audits the toolchain and RUSTC_WRAPPER conflicts, audit runs a 12-rule static scan with no build, and init writes a strict clippy.toml, [lints] section, and deny.toml; it also carries a tool matrix for build caching and target-directory hygiene. MIT, 237 stars, created 2026-12-05. Trialed read-only on virtuoso-cli on this machine: doctor reports facts correctly and marks missing tools as degraded; the audit test exemption does not take effect and its score has no resolution, so treat audit as a rule checklist only.</p>
 </details>
 
 ### Resources (18)
