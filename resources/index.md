@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 106 个）
+## GitHub 仓库收藏（共 107 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -479,7 +479,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>面向 Muse（Meta 的 AI 个人助理）中文用户的 300 条用法合集：每条一个生活痛点加三步说法，点开照着对 Muse 说就能用，覆盖生活日常、工作效率、购物省钱、本土服务、健康等 15 类。注意：内容是自然语言玩法清单，不是可安装的 SKILL.md 技能包；每条都嵌了作者的邀请码，本质是拉新内容。仓库无 LICENSE 文件。1,256 stars，2026-10-05 建仓。</p>
 </details>
 
-### 资源与收藏（18）
+### 资源与收藏（19）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -569,6 +569,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/alesha-pro/llm.asm">alesha-pro/llm.asm</a></summary>
 <p>纯汇编的裸机 LLM 推理引擎与可启动 OS：x86-64 NASM + 手写 SM86 SASS，零 C、零 libc、零 CUDA；宣称从 UEFI 直启 RTX 3090 跑 Qwen3.5-35B-A3B（Q4_K_M、64K 上下文、194–226 tok/s），内置 NASM 写的 TCP/IP 栈与 OpenAI 兼容 API。00-engine 约 3.7 MB 汇编、体量真实；但性能与全链路均为作者自述，未见独立复现，待核实。MIT，6.3k stars，2026-11-25 建仓。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/Rick-newbit/muse-newbit">Rick-newbit/muse-newbit</a></summary>
+<p>给 Muse 用的「满血版」配置包：AGENTS.md（核心规则、并行派遣、主动性学习五触发点、记忆流水账整理、隐私防火墙）+ MEMORY.md 模板 + active-learning 与 memory-curator 两个技能，安装走备份→方案→批准→回滚协议。MIT，38 stars，2026-12-09 建仓。评估：与本机现有系统（运行时记忆库、后台自整理、AGENTS.md 实战教训）大面积重复且记忆架构冲突，不整套装，仅借鉴其触发点清单与方法计数两处表述。</p>
 </details>
 
 ## 程序
