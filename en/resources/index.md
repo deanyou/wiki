@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (105 repositories)
+## GitHub Collection (106 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -363,7 +363,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (22)
+### Skills & Visualization (23)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -474,6 +474,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a></summary>
 <p>A Rust toolchain skill pack and zero-dependency Node CLI toolkit for AI coding agents: doctor audits the toolchain and RUSTC_WRAPPER conflicts, audit runs a 12-rule static scan with no build, and init writes a strict clippy.toml, [lints] section, and deny.toml; it also carries a tool matrix for build caching and target-directory hygiene. MIT, 237 stars, created 2026-12-05. Trialed read-only on virtuoso-cli on this machine: doctor reports facts correctly and marks missing tools as degraded; the audit test exemption does not take effect and its score has no resolution, so treat audit as a rule checklist only.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/jasonbitsmith/muse-skills">jasonbitsmith/muse-skills</a></summary>
+<p>A Chinese collection of 300 usage playbooks for Muse, Meta's AI personal assistant. Each entry names one daily pain point and gives three steps to say to Muse. The 15 groups cover daily life, work, shopping, local services, and health. The entries are natural-language prompts, not installable SKILL.md packages. Each entry carries the author's referral code. The repository has no LICENSE file. 1,256 stars, created 2026-10-05.</p>
 </details>
 
 ### Resources (18)
