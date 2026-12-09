@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 107 个）
+## GitHub 仓库收藏（共 108 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -361,7 +361,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### 技能与可视化（23）
+### 技能与可视化（24）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -477,6 +477,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/jasonbitsmith/muse-skills">jasonbitsmith/muse-skills</a></summary>
 <p>面向 Muse（Meta 的 AI 个人助理）中文用户的 300 条用法合集：每条一个生活痛点加三步说法，点开照着对 Muse 说就能用，覆盖生活日常、工作效率、购物省钱、本土服务、健康等 15 类。注意：内容是自然语言玩法清单，不是可安装的 SKILL.md 技能包；每条都嵌了作者的邀请码，本质是拉新内容。仓库无 LICENSE 文件。1,256 stars，2026-10-05 建仓。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/dontbesilent2025/dbskill">dontbesilent2025/dbskill</a></summary>
+<p>dontbesilent 的中文 AI Skills 工具箱，共 38 个 Skill：入口 /dbs 是调度台，按问题选技能、定顺序，能少用就少用。覆盖商业诊断（生意卡点、续费、定价）、同行对标、JTBD、内容选题与标题封面、共鸣与违规风险检查、查 AI 味等。方法来自作者 16,152 条公开推文，蒸馏为 4,176 个知识原子。v4.1.0，11,710 stars，2026-03-20 建仓。许可证为 All Rights Reserved：可装可用，不可二次分发。</p>
 </details>
 
 ### 资源与收藏（19）

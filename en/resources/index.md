@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (107 repositories)
+## GitHub Collection (108 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -363,7 +363,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (23)
+### Skills & Visualization (24)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -479,6 +479,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/jasonbitsmith/muse-skills">jasonbitsmith/muse-skills</a></summary>
 <p>A Chinese collection of 300 usage playbooks for Muse, Meta's AI personal assistant. Each entry names one daily pain point and gives three steps to say to Muse. The 15 groups cover daily life, work, shopping, local services, and health. The entries are natural-language prompts, not installable SKILL.md packages. Each entry carries the author's referral code. The repository has no LICENSE file. 1,256 stars, created 2026-10-05.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/dontbesilent2025/dbskill">dontbesilent2025/dbskill</a></summary>
+<p>A Chinese toolbox of 38 agent skills by dontbesilent. One entry command, /dbs, reads the problem and routes it to the right skills in the right order. The set covers business diagnosis, peer benchmarking, JTBD analysis, content planning, title and cover writing, resonance and risk checks, and an AI-style check. The method comes from the author's 16,152 public posts, distilled into 4,176 knowledge atoms. Version 4.1.0. 11,710 stars, created 2026-03-20. The license is All Rights Reserved: you may install and use it, but you may not redistribute it.</p>
 </details>
 
 ### Resources (19)
