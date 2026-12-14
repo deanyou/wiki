@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 109 个）
+## GitHub 仓库收藏（共 110 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -27,7 +27,7 @@ details.repo-entry summary { cursor: pointer; }
 details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </style>
 
-### 我的项目（4）
+### 我的项目（5）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/virtuoso-cli">deanyou/virtuoso-cli</a></summary>
@@ -47,6 +47,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/pstack">deanyou/pstack</a></summary>
 <p>poteto pstack skill 合集的 fork：harness-neutral 改写（去 Cursor 专属表述），与官方 cursor/plugins/pstack 保持同步，供本地 pi/dsh 派单使用。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/FormalGen">deanyou/FormalGen</a></summary>
+<p>lamm-mit/FormalGen 的 fork（2026-12-09 建）：把论文里的物理机制形式化为数学映射组合，用 Lean 4 + mathlib 校验、变异注错、仿真验证；本机原型用其 interfaces / Z3 连接筛 / 变异基准模式回填了 Rule2DRC 的 spec2drc 前置门。Apache-2.0。</p>
 </details>
 
 

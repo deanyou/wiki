@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (109 repositories)
+## GitHub Collection (110 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -29,7 +29,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </style>
 
 
-### My Projects (4)
+### My Projects (5)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/virtuoso-cli">deanyou/virtuoso-cli</a></summary>
@@ -49,6 +49,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/deanyou/pstack">deanyou/pstack</a></summary>
 <p>my fork of poteto&#x27;s pstack skill set: a harness-neutral rewrite (Cursor-specific wording removed), kept in sync with the official cursor/plugins pstack, used for local pi/dsh dispatch.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/deanyou/FormalGen">deanyou/FormalGen</a></summary>
+<p>my fork of lamm-mit/FormalGen (created 2026-12-09): turns physical mechanisms from papers into compositions of mathematical maps, checked with Lean 4 + mathlib, mutation-tested and simulation-verified; the local prototype reused its interfaces / Z3 connection screen / mutation-benchmark pattern to backfill Rule2DRC&#x27;s spec2drc pre-gate. Apache-2.0.</p>
 </details>
 
 
