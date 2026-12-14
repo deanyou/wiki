@@ -15,3 +15,4 @@ Resources and articles on agent harnesses, task orchestration, and verification 
 ## Articles
 
 - [Harness, Loop, and Graph](harness-loop-graph.md): a short concept note on three ways to organize agents.
+- [Poteto Vocabulary](poteto-vocabulary.md): 39 words from @poteto's two lists, deduped (12 precise engineering words + 29 rageprompt words), each with one plain-language line and one line to paste into a prompt.
