@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (112 repositories)
+## GitHub Collection (113 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -501,7 +501,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>A Chinese toolbox of 38 agent skills by dontbesilent. One entry command, /dbs, reads the problem and routes it to the right skills in the right order. The set covers business diagnosis, peer benchmarking, JTBD analysis, content planning, title and cover writing, resonance and risk checks, and an AI-style check. The method comes from the author's 16,152 public posts, distilled into 4,176 knowledge atoms. Version 4.1.0. 11,710 stars, created 2026-03-20. The license is All Rights Reserved: you may install and use it, but you may not redistribute it.</p>
 </details>
 
-### Resources (20)
+### Resources (21)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -602,6 +602,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/jub0t/Concat">jub0t/Concat</a></summary>
 <p>A free, open-source, cross-platform non-linear video editor (Rust, AGPL-3.0) — the open-source CapCut alternative. Offline-first and self-hostable, with an MCP server so AI agents can drive editing workflows; it also includes voice cloning and YouTube Shorts automation. 27.4k stars, version 0.2.14.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></summary>
+<p>HeyGen's open-source AI video editor (TypeScript, Apache-2.0). The core idea is "Write HTML, render MP4": motion graphics built from HTML, CSS, JavaScript, and seekable animations, rendered deterministically to MP4, no React required. The output is a real frame-accurate project, so a change touches only that part. Built for agents: Claude Code, Codex, and Cursor drive it via skills or MCP; a browser Studio and desktop app are also available (free plan). Built-in skills cover remaking any video, porting Remotion projects, Figma-to-motion, PR walkthroughs, and docs-to-video. 105.9k stars.</p>
 </details>
 
 ## Programs

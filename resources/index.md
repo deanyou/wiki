@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 112 个）
+## GitHub 仓库收藏（共 113 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -499,7 +499,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>dontbesilent 的中文 AI Skills 工具箱，共 38 个 Skill：入口 /dbs 是调度台，按问题选技能、定顺序，能少用就少用。覆盖商业诊断（生意卡点、续费、定价）、同行对标、JTBD、内容选题与标题封面、共鸣与违规风险检查、查 AI 味等。方法来自作者 16,152 条公开推文，蒸馏为 4,176 个知识原子。v4.1.0，11,710 stars，2026-03-20 建仓。许可证为 All Rights Reserved：可装可用，不可二次分发。</p>
 </details>
 
-### 资源与收藏（20）
+### 资源与收藏（21）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -599,6 +599,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/jub0t/Concat">jub0t/Concat</a></summary>
 <p>开源 CapCut 替代品（Rust，AGPL-3.0）：免费、跨平台、离线优先的非线性视频剪辑器，可自托管；带 MCP 服务，剪辑流程能由 AI agent 驱动做自动化，另含声音克隆、YouTube Shorts 自动化。27.4k stars，当前版本 0.2.14。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></summary>
+<p>HeyGen 的开源 AI 视频剪辑器（TypeScript，Apache-2.0）：核心理念「Write HTML, render MP4」——用 HTML/CSS/JS + 可 seek 动画做动效视频，确定性渲染成 MP4，不用 React；产出是精确到帧的真实工程，改一处只改一处。为 agent 而生：Claude Code、Codex、Cursor 装 skills 或走 MCP 驱动，另有浏览器 Studio 与桌面 App（免费版）。内置技能覆盖翻拍视频、Remotion 迁移、Figma 转动效、PR walkthrough、docs-to-video。105.9k stars。</p>
 </details>
 
 ## 程序
