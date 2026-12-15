@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (111 repositories)
+## GitHub Collection (112 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -80,7 +80,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (58)
+### Agent Harnesses & Tooling (59)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -370,6 +370,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/krl-gr/upcomputer">krl-gr/upcomputer</a></summary>
 <p>An open-source fork of T3 Code: one desktop app that runs several coding agents side by side (Claude Code, Codex, and more), turns chats into tasks for background workers, supports bots with long-term memory, and reconnects remotely over Tailscale or SSH; MIT, 370 stars. Trial-installed on the Mac (core-v0.0.41) as a reference for the bot plan.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/wangrongding/SuperHive">wangrongding/SuperHive</a></summary>
+<p>An open-source shared workspace for humans and AI coding agents (TypeScript, AGPL-3.0). It puts you, your teammates, and several coding agents in one room: @ an agent to hand it work, or set a lead agent to route messages, and agents can delegate to each other. Each agent's sessions, files, and command permissions stay on its own machine. You can answer an agent's questions from your phone via Feishu or WeChat; every @ shows live progress with stop and retry, and each turn's usage and cost are recorded. It works with Codex, Claude Code, Copilot, Gemini CLI, pi, DeepSeek Harness, and 20+ other agents, and the built-in Bee agent needs only an API key. Desktop app or npm `hive` CLI. 988 stars.</p>
 </details>
 
 

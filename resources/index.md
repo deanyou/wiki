@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 111 个）
+## GitHub 仓库收藏（共 112 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -78,7 +78,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（58）
+### Agent Harness 与工具链（59）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -368,6 +368,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/krl-gr/upcomputer">krl-gr/upcomputer</a></summary>
 <p>T3 Code 的开源 fork：一个桌面端同时跑 Claude Code、Codex 等多个 coding agent，聊天转任务由后台 worker 执行、可建带长期记忆的 Bot、支持 Tailscale/SSH 远程接续；MIT，370 stars。用户已在 Mac 上试装 core-v0.0.41，作为 bot 方案的参考。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/wangrongding/SuperHive">wangrongding/SuperHive</a></summary>
+<p>人 + AI 编程 agent 的开源共享工作台（TypeScript，AGPL-3.0）：把你、队友和多个 coding agent 放进同一个「房间」协作，@ 某个 agent 派活、可设主 agent 分发路由，agent 之间能互相委派；每个 agent 的会话、文件与命令权限留在各自机器上；手机经飞书/微信回 agent 的提问；每次 @ 都能看实时进度、可停可重试，每轮用量与花费有记录。支持 Codex、Claude Code、Copilot、Gemini CLI、pi、dsh 等 20 多种 agent，内置 Bee agent 只需填 API key。桌面 App 或 npm 装 hive，988 stars。</p>
 </details>
 
 
