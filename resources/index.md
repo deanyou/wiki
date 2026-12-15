@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 110 个）
+## GitHub 仓库收藏（共 111 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -494,7 +494,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>dontbesilent 的中文 AI Skills 工具箱，共 38 个 Skill：入口 /dbs 是调度台，按问题选技能、定顺序，能少用就少用。覆盖商业诊断（生意卡点、续费、定价）、同行对标、JTBD、内容选题与标题封面、共鸣与违规风险检查、查 AI 味等。方法来自作者 16,152 条公开推文，蒸馏为 4,176 个知识原子。v4.1.0，11,710 stars，2026-03-20 建仓。许可证为 All Rights Reserved：可装可用，不可二次分发。</p>
 </details>
 
-### 资源与收藏（19）
+### 资源与收藏（20）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -589,6 +589,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/Rick-newbit/muse-newbit">Rick-newbit/muse-newbit</a></summary>
 <p>给 Muse 用的「满血版」配置包：AGENTS.md（核心规则、并行派遣、主动性学习五触发点、记忆流水账整理、隐私防火墙）+ MEMORY.md 模板 + active-learning 与 memory-curator 两个技能，安装走备份→方案→批准→回滚协议。MIT，38 stars，2026-12-09 建仓。评估：与本机现有系统（运行时记忆库、后台自整理、AGENTS.md 实战教训）大面积重复且记忆架构冲突，不整套装，仅借鉴其触发点清单与方法计数两处表述。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/jub0t/Concat">jub0t/Concat</a></summary>
+<p>开源 CapCut 替代品（Rust，AGPL-3.0）：免费、跨平台、离线优先的非线性视频剪辑器，可自托管；带 MCP 服务，剪辑流程能由 AI agent 驱动做自动化，另含声音克隆、YouTube Shorts 自动化。27.4k stars，当前版本 0.2.14。</p>
 </details>
 
 ## 程序

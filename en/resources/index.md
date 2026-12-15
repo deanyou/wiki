@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (110 repositories)
+## GitHub Collection (111 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -496,7 +496,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>A Chinese toolbox of 38 agent skills by dontbesilent. One entry command, /dbs, reads the problem and routes it to the right skills in the right order. The set covers business diagnosis, peer benchmarking, JTBD analysis, content planning, title and cover writing, resonance and risk checks, and an AI-style check. The method comes from the author's 16,152 public posts, distilled into 4,176 knowledge atoms. Version 4.1.0. 11,710 stars, created 2026-03-20. The license is All Rights Reserved: you may install and use it, but you may not redistribute it.</p>
 </details>
 
-### Resources (19)
+### Resources (20)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -592,6 +592,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/Rick-newbit/muse-newbit">Rick-newbit/muse-newbit</a></summary>
 <p>A "full-power" configuration pack for Muse: an AGENTS.md with core rules, parallel dispatch, five active-learning triggers, a memory log-and-curate flow, and a privacy firewall; a MEMORY.md template; and two skills, active-learning and memory-curator. Its install flow backs up first, proposes a plan, and supports rollback. MIT, 38 stars, created 2026-12-09. Assessment: it overlaps heavily with the tuned local setup and its memory model conflicts with it. Do not install it as a set; borrow only its trigger checklist and method counters.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/jub0t/Concat">jub0t/Concat</a></summary>
+<p>A free, open-source, cross-platform non-linear video editor (Rust, AGPL-3.0) — the open-source CapCut alternative. Offline-first and self-hostable, with an MCP server so AI agents can drive editing workflows; it also includes voice cloning and YouTube Shorts automation. 27.4k stars, version 0.2.14.</p>
 </details>
 
 ## Programs
