@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (114 repositories)
+## GitHub Collection (115 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -80,7 +80,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (59)
+### Agent Harnesses & Tooling (60)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -375,6 +375,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/wangrongding/SuperHive">wangrongding/SuperHive</a></summary>
 <p>An open-source shared workspace for humans and AI coding agents (TypeScript, AGPL-3.0). It puts you, your teammates, and several coding agents in one room: @ an agent to hand it work, or set a lead agent to route messages, and agents can delegate to each other. Each agent's sessions, files, and command permissions stay on its own machine. You can answer an agent's questions from your phone via Feishu or WeChat; every @ shows live progress with stop and retry, and each turn's usage and cost are recorded. It works with Codex, Claude Code, Copilot, Gemini CLI, pi, DeepSeek Harness, and 20+ other agents, and the built-in Bee agent needs only an API key. Desktop app or npm `hive` CLI. 988 stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/knapcio/ds41-fast">knapcio/ds41-fast</a></summary>
+<p>A lossless inference engine for DeepSeek-V4.1-Flash-1214 across four NVIDIA DGX Sparks (C++/CUDA, MIT). No framework underneath: a custom GB10 engine (sm_121a), raw ConnectX-7 200G RoCE RDMA, lossless speculative decoding (BINV=1), and a small Rust server speaking both OpenAI and Anthropic APIs (including Claude Code). Single-stream decode 92.2 tok/s with 116.9 ms median TTFT, 547.1 tok/s across 64 streams, 1M-token context; RealMark quick 1,533.2 (98.4%, Grade A), qeval 71/75. v0.7.8, 195 stars.</p>
 </details>
 
 

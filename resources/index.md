@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 114 个）
+## GitHub 仓库收藏（共 115 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -78,7 +78,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（59）
+### Agent Harness 与工具链（60）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -373,6 +373,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/wangrongding/SuperHive">wangrongding/SuperHive</a></summary>
 <p>人 + AI 编程 agent 的开源共享工作台（TypeScript，AGPL-3.0）：把你、队友和多个 coding agent 放进同一个「房间」协作，@ 某个 agent 派活、可设主 agent 分发路由，agent 之间能互相委派；每个 agent 的会话、文件与命令权限留在各自机器上；手机经飞书/微信回 agent 的提问；每次 @ 都能看实时进度、可停可重试，每轮用量与花费有记录。支持 Codex、Claude Code、Copilot、Gemini CLI、pi、dsh 等 20 多种 agent，内置 Bee agent 只需填 API key。桌面 App 或 npm 装 hive，988 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/knapcio/ds41-fast">knapcio/ds41-fast</a></summary>
+<p>在 4 台 NVIDIA DGX Spark 上无损跑 DeepSeek-V4.1-Flash-1214 的推理引擎（C++/CUDA，MIT）：无框架，自研 GB10 引擎（sm_121a）+ ConnectX-7 200G RoCE RDMA 直连 + 无损投机解码（BINV=1），Rust 小服务同时提供 OpenAI 与 Anthropic API（含 Claude Code）。单流解码 92.2 tok/s、TTFT 中位 116.9ms，并发 64 流 547.1 tok/s，上下文 1M tokens；RealMark quick 1533.2 分（98.4%，A 级）、qeval 71/75。v0.7.8，195 stars。</p>
 </details>
 
 
