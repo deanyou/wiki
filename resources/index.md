@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 115 个）
+## GitHub 仓库收藏（共 116 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -78,7 +78,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（60）
+### Agent Harness 与工具链（61）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -378,6 +378,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/knapcio/ds41-fast">knapcio/ds41-fast</a></summary>
 <p>在 4 台 NVIDIA DGX Spark 上无损跑 DeepSeek-V4.1-Flash-1214 的推理引擎（C++/CUDA，MIT）：无框架，自研 GB10 引擎（sm_121a）+ ConnectX-7 200G RoCE RDMA 直连 + 无损投机解码（BINV=1），Rust 小服务同时提供 OpenAI 与 Anthropic API（含 Claude Code）。单流解码 92.2 tok/s、TTFT 中位 116.9ms，并发 64 流 547.1 tok/s，上下文 1M tokens；RealMark quick 1533.2 分（98.4%，A 级）、qeval 71/75。v0.7.8，195 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/antirez/ds4">antirez/ds4</a></summary>
+<p>antirez（Redis 作者）的 DwarfStar：面向消费级硬件的本地推理引擎（C，MIT），专为 DeepSeek V4/V4.1 Flash、Mistral 5、GLM 5.x、Qwen3.8 Flash Next 等少数几个优秀模型优化，非通用 GGUF 运行器，须用项目自产的 GGUF 文件。支持 Metal（Mac 64GB 起，96GB+ 跑 DeepSeek/GLM；小内存可用 SSD 流式加载）、CUDA（DGX Spark 为主，也支持 Ada 等多卡）、ROCm（Strix Halo）。模型加载、提示词渲染、工具调用、KV 状态、HTTP 服务与 coding agent 一体化集成测试。24.7k stars。</p>
 </details>
 
 

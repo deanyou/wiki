@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (115 repositories)
+## GitHub Collection (116 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -80,7 +80,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (60)
+### Agent Harnesses & Tooling (61)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -380,6 +380,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/knapcio/ds41-fast">knapcio/ds41-fast</a></summary>
 <p>A lossless inference engine for DeepSeek-V4.1-Flash-1214 across four NVIDIA DGX Sparks (C++/CUDA, MIT). No framework underneath: a custom GB10 engine (sm_121a), raw ConnectX-7 200G RoCE RDMA, lossless speculative decoding (BINV=1), and a small Rust server speaking both OpenAI and Anthropic APIs (including Claude Code). Single-stream decode 92.2 tok/s with 116.9 ms median TTFT, 547.1 tok/s across 64 streams, 1M-token context; RealMark quick 1,533.2 (98.4%, Grade A), qeval 71/75. v0.7.8, 195 stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/antirez/ds4">antirez/ds4</a></summary>
+<p>DwarfStar by antirez (the Redis author): a native local inference engine for consumer hardware (C, MIT), optimized for a small set of models — DeepSeek V4/V4.1 Flash, Mistral 5, GLM 5.x, Qwen3.8 Flash Next — not a general GGUF runner; it needs the GGUF files the project produces. Metal (Macs with 64 GB+, 96 GB+ for DeepSeek/GLM, SSD streaming for smaller machines), CUDA (DGX Spark first, also multi-GPU Ada systems), ROCm (Strix Halo). Model loading, prompt rendering, tool calls, KV state, the HTTP server, and the coding agent are built and tested together. 24.7k stars.</p>
 </details>
 
 
