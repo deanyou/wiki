@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (113 repositories)
+## GitHub Collection (114 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -378,7 +378,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (24)
+### Skills & Visualization (25)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -499,6 +499,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/dontbesilent2025/dbskill">dontbesilent2025/dbskill</a></summary>
 <p>A Chinese toolbox of 38 agent skills by dontbesilent. One entry command, /dbs, reads the problem and routes it to the right skills in the right order. The set covers business diagnosis, peer benchmarking, JTBD analysis, content planning, title and cover writing, resonance and risk checks, and an AI-style check. The method comes from the author's 16,152 public posts, distilled into 4,176 knowledge atoms. Version 4.1.0. 11,710 stars, created 2026-03-20. The license is All Rights Reserved: you may install and use it, but you may not redistribute it.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/janestreet/agent_skills">janestreet/agent_skills</a></summary>
+<p>Jane Street's internal agent skills, exported for public use (MIT). Each skill is a directory with a SKILL.md file: copy it into your agent's skills folder, or paste the text into a chat as a system prompt. Currently a single skill: socratic-tutor, which turns an LLM into a strict Socratic tutor — a diagnostic, a level 0–5 skill map, one question at a time, spaced review, and a final assessment. The authors do not accept PRs changing existing skills. 20.3k stars.</p>
 </details>
 
 ### Resources (21)
