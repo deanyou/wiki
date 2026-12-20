@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 116 个）
+## GitHub 仓库收藏（共 119 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -78,7 +78,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（61）
+### Agent Harness 与工具链（64）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -383,6 +383,21 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/antirez/ds4">antirez/ds4</a></summary>
 <p>antirez（Redis 作者）的 DwarfStar：面向消费级硬件的本地推理引擎（C，MIT），专为 DeepSeek V4/V4.1 Flash、Mistral 5、GLM 5.x、Qwen3.8 Flash Next 等少数几个优秀模型优化，非通用 GGUF 运行器，须用项目自产的 GGUF 文件。支持 Metal（Mac 64GB 起，96GB+ 跑 DeepSeek/GLM；小内存可用 SSD 流式加载）、CUDA（DGX Spark 为主，也支持 Ada 等多卡）、ROCm（Strix Halo）。模型加载、提示词渲染、工具调用、KV 状态、HTTP 服务与 coding agent 一体化集成测试。24.7k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></summary>
+<p>免训练改大模型：用对照示例与打分器在权重空间里消掉指定行为方向，默认去审查（压制拒绝），另可去 slop、去谄媚、改情感取向、缩短回答。社区已在 HF 发布数千个改后模型，第三方对照称消融效果最精准。48.1k stars。注意：作者 2026-11-28 告别，仓库已归档，不再维护。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/anthropics/rattle">anthropics/rattle</a></summary>
+<p>Anthropic 的验证优先系统语言（Rust 实现，Apache-2.0）：Rust 式语法 + 依赖类型，函数带 requires/ensures 契约（AnTT 证明助手），验证直达可执行字节；自带已验证 O3 后端与 x86/Linux 形式化模型。演示包括已验证 zlib（比 libdeflate 快 1.5 倍）、已验证编译器、Linux 在模型上启动并跑 GCC/Python/nginx。研究预览，不维护、不收贡献。22.4k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></summary>
+<p>NVIDIA 开源计算机使用 agent（Python/Go，Apache-2.0）：从一个终端在隔离目标机上跑桌面、浏览器、终端任务。CLI 建 VM + OpenShell 沙箱，agent 在沙箱内经 HTTPS 控制目标机的屏幕、浏览器与终端；规划、执行、评估可用不同模型，工具审批与执行轨迹全记录。研究导向：沙箱安全控制、规划执行、模型配置对比。1.3k stars。</p>
 </details>
 
 

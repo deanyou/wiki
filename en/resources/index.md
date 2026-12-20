@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (116 repositories)
+## GitHub Collection (119 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -80,7 +80,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (61)
+### Agent Harnesses & Tooling (64)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -385,6 +385,21 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/antirez/ds4">antirez/ds4</a></summary>
 <p>DwarfStar by antirez (the Redis author): a native local inference engine for consumer hardware (C, MIT), optimized for a small set of models — DeepSeek V4/V4.1 Flash, Mistral 5, GLM 5.x, Qwen3.8 Flash Next — not a general GGUF runner; it needs the GGUF files the project produces. Metal (Macs with 64 GB+, 96 GB+ for DeepSeek/GLM, SSD streaming for smaller machines), CUDA (DGX Spark first, also multi-GPU Ada systems), ROCm (Strix Halo). Model loading, prompt rendering, tool calls, KV state, the HTTP server, and the coding agent are built and tested together. 24.7k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></summary>
+<p>Training-free language model modification: use contrasting examples and scorers to remove a chosen behavior direction from weight space. Default action is censorship removal (refusal suppression); also suppresses slop and sycophancy, alters emotional alignment, shortens answers. The community has published thousands of modified models on Hugging Face; third-party comparisons call its abliteration the most surgical. 48.1k stars. Note: the author said farewell on 2026-11-28 and the repository is archived, no longer maintained.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/anthropics/rattle">anthropics/rattle</a></summary>
+<p>Anthropic's verification-first systems language (Rust, Apache-2.0): Rust-like syntax with dependent types, functions carry requires/ensures contracts (AnTT proof assistant), verification reaches the executable bytes; ships a verified O3 backend and a formal x86/Linux model. Demos include a verified zlib (~1.5x faster than libdeflate), a verified compiler, and Linux booting on the model running GCC, Python, and nginx. Research preview, not maintained, no contributions accepted. 22.4k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></summary>
+<p>NVIDIA's open computer-use agent (Python/Go, Apache-2.0): run desktop, browser, and terminal tasks on isolated target machines from one terminal. The CLI provisions VMs and OpenShell sandboxes; the agent inside the sandbox controls the target's screen, browser, and terminal over HTTPS. Planning, execution, and assessment can use different models; tool approvals and execution traces are fully recorded. Research focus: sandbox security controls, planning and execution, model configuration comparison. 1.3k stars.</p>
 </details>
 
 
