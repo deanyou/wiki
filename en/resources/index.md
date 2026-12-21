@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (119 repositories)
+## GitHub Collection (120 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -531,7 +531,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>Jane Street's internal agent skills, exported for public use (MIT). Each skill is a directory with a SKILL.md file: copy it into your agent's skills folder, or paste the text into a chat as a system prompt. Currently a single skill: socratic-tutor, which turns an LLM into a strict Socratic tutor — a diagnostic, a level 0–5 skill map, one question at a time, spaced review, and a final assessment. The authors do not accept PRs changing existing skills. 20.3k stars.</p>
 </details>
 
-### Resources (21)
+### Resources (22)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -637,6 +637,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></summary>
 <p>HeyGen's open-source AI video editor (TypeScript, Apache-2.0). The core idea is "Write HTML, render MP4": motion graphics built from HTML, CSS, JavaScript, and seekable animations, rendered deterministically to MP4, no React required. The output is a real frame-accurate project, so a change touches only that part. Built for agents: Claude Code, Codex, and Cursor drive it via skills or MCP; a browser Studio and desktop app are also available (free plan). Built-in skills cover remaking any video, porting Remotion projects, Figma-to-motion, PR walkthroughs, and docs-to-video. 105.9k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/DeepCybo-PhysAI/360-JEPA">DeepCybo-PhysAI/360-JEPA</a></summary>
+<p>JEPA representation learning on panoramic images (Python, MIT): it turns the change caused by tilting a panoramic camera into a self-supervised signal — a student sees a masked, rotated panorama and predicts the momentum teacher's representation of the same physical direction in another view (ray-aligned, no depth estimation), predicting representations rather than pixels. Ships 360RepBench (14 frozen-representation tracks) and PanoEnhance-10K. Polar-region segmentation mIoU rises from 19.72 to 46.78. 1.1k stars.</p>
 </details>
 
 ## Programs

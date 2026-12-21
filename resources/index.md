@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 119 个）
+## GitHub 仓库收藏（共 120 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -529,7 +529,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>Jane Street 内部导出的 agent 技能合集（MIT）：每个技能是一个带 SKILL.md 的目录，复制进 agent 的 skills 文件夹即可用，也可把正文粘进聊天当 system prompt。目前只有一个技能：socratic-tutor——把 LLM 变成严格的苏格拉底式家教：先诊断、再画 0–5 级技能地图，一次只问一个问题，间隔复习，最后考核。作者声明不接受改现有技能的 PR。20.3k stars。</p>
 </details>
 
-### 资源与收藏（21）
+### 资源与收藏（22）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -634,6 +634,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></summary>
 <p>HeyGen 的开源 AI 视频剪辑器（TypeScript，Apache-2.0）：核心理念「Write HTML, render MP4」——用 HTML/CSS/JS + 可 seek 动画做动效视频，确定性渲染成 MP4，不用 React；产出是精确到帧的真实工程，改一处只改一处。为 agent 而生：Claude Code、Codex、Cursor 装 skills 或走 MCP 驱动，另有浏览器 Studio 与桌面 App（免费版）。内置技能覆盖翻拍视频、Remotion 迁移、Figma 转动效、PR walkthrough、docs-to-video。105.9k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/DeepCybo-PhysAI/360-JEPA">DeepCybo-PhysAI/360-JEPA</a></summary>
+<p>全景图上的 JEPA 表征学习（Python，MIT）：把相机倾斜造成的画面变化当作自监督信号，学生看遮住、旋转过的全景图，预测动量教师在另一视角下的表征（按射线对齐，无需深度估计），预测表征而非像素；附 360RepBench（14 条冻结表征评测）与 PanoEnhance-10K。极区分割 mIoU 由 19.72 升至 46.78。1.1k stars。</p>
 </details>
 
 ## 程序
