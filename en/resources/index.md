@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (121 repositories)
+## GitHub Collection (122 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -80,7 +80,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (65)
+### Agent Harnesses & Tooling (66)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -400,6 +400,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></summary>
 <p>NVIDIA's open computer-use agent (Python/Go, Apache-2.0): run desktop, browser, and terminal tasks on isolated target machines from one terminal. The CLI provisions VMs and OpenShell sandboxes; the agent inside the sandbox controls the target's screen, browser, and terminal over HTTPS. Planning, execution, and assessment can use different models; tool approvals and execution traces are fully recorded. Research focus: sandbox security controls, planning and execution, model configuration comparison. 1.3k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/taehnkim/webxtract">taehnkim/webxtract</a></summary>
+<p>A 99KB machine learning library for extracting articles from raw HTML (JS, MIT): a streaming tokenizer plus quantized tree models extract title, authors, publication date, and clean body in ~4.6ms median. Zero runtime dependencies, no jsdom, no LLM; runs on Node 20+, Edge workers, and browsers. Benchmarked on 62 human-audited unseen sites against Jev and Cloudflare Clairic. 249 stars, created 2026-12-21.</p>
 </details>
 
 <details class="repo-entry">

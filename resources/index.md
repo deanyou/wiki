@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 121 个）
+## GitHub 仓库收藏（共 122 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -78,7 +78,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（65）
+### Agent Harness 与工具链（66）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -398,6 +398,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></summary>
 <p>NVIDIA 开源计算机使用 agent（Python/Go，Apache-2.0）：从一个终端在隔离目标机上跑桌面、浏览器、终端任务。CLI 建 VM + OpenShell 沙箱，agent 在沙箱内经 HTTPS 控制目标机的屏幕、浏览器与终端；规划、执行、评估可用不同模型，工具审批与执行轨迹全记录。研究导向：沙箱安全控制、规划执行、模型配置对比。1.3k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/taehnkim/webxtract">taehnkim/webxtract</a></summary>
+<p>99KB 的机器学习文章抽取库（JS，MIT）：流式分词器 + 量化树模型，从原始 HTML 里抽标题、作者、发布日期与干净正文，中位约 4.6ms；零运行时依赖，不用 jsdom、不用 LLM，可跑在 Node 20+、Edge worker 与浏览器里。62 个人工审核的未见站点上与 Jev、Cloudflare Clairic 对照评测。249 stars，2026-12-21 刚建仓。</p>
 </details>
 
 <details class="repo-entry">
