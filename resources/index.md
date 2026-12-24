@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 125 个）
+## GitHub 仓库收藏（共 126 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -83,7 +83,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（66）
+### Agent Harness 与工具链（67）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -413,6 +413,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/EricTechPro/super-board">EricTechPro/super-board</a></summary>
 <p>Claude Code 自主开发闭环（MIT）：GitHub Project 看板驱动 build → QA → review 循环，一行命令安装；站内有 pstack 技能地图，按 Plan → Design → Build → Test → Deploy → Maintain 六步给最佳实践顺序。929 stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/yetone/alma">yetone/alma</a></summary>
+<p>AI agent harness 与 herdr 的 GUI 客户端（Go，MIT）：把 Claude Code、Codex、pi agent 都显示为聊天，哪个需要你一目了然，手机上也能回；自带 agent 接各大模型商、skills、MCP、内置浏览器与本地记忆。覆盖 macOS、Windows、Linux、iPhone、Android，手机与桌面间走端到端加密中继。821 stars，2026-12-24 刚公开，尚无正式 release。</p>
 </details>
 
 

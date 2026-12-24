@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (125 repositories)
+## GitHub Collection (126 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -85,7 +85,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (66)
+### Agent Harnesses & Tooling (67)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -415,6 +415,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/EricTechPro/super-board">EricTechPro/super-board</a></summary>
 <p>An autonomous development loop for Claude Code (MIT): a GitHub Projects board drives the build → QA → review cycle, installed with one command; the site also hosts a pstack skill map laying out the six-step best-practice order Plan → Design → Build → Test → Deploy → Maintain. 929 stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/yetone/alma">yetone/alma</a></summary>
+<p>An AI agent harness and the GUI client for herdr (Go, MIT). It shows every Claude Code, Codex, and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser, and local memory. It covers macOS, Windows, Linux, iPhone, and Android, with an end-to-end encrypted relay between phone and desktop. 821 stars, made public 2026-12-24, no formal release yet.</p>
 </details>
 
 
