@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 123 个）
+## GitHub 仓库收藏（共 124 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -55,7 +55,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### IC · EDA（4）
+### IC · EDA（5）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/snu-mllab/Rule2DRC">snu-mllab/Rule2DRC</a></summary>
@@ -75,6 +75,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/DingoOz/TraceMaker">DingoOz/TraceMaker</a></summary>
 <p>给 KiCad 用的自动布线器加元件布局器（C++20，Linux；CUDA 12 可加速，另有社区贡献的 macOS Metal 构建）：读 .kicad_pcb，把未布的连接布完、过孔打好再写回，只动自己生成的内容、其余字节原样保留；成绩以 KiCad 自家 DRC（kicad-cli pcb drc）为准，不自评。亮点演示：6 层 BGA-100 加 DDR3L 参考板 101/101 全布通、0 DRC 错误（作者自报）；支持跨无源器件的 xSignal 偏斜匹配与差分对。GPL-3.0，243 stars，当前版本 0.12.1。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/das-dias/openiclib">das-dias/openiclib</a></summary>
+<p>开源集成电路库（Python，MIT）：可搜索的硅验证 IC 设计目录，覆盖 SKY130、IHP SG13G2、GF180 三个开源 PDK，自动从 GitHub/GitLab 发现并分类设计。3 stars，2026-05 建仓，最新提交 2026-07-07，之后无更新。</p>
 </details>
 
 
