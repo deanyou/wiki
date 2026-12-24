@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 122 个）
+## GitHub 仓库收藏（共 123 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -411,7 +411,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### 技能与可视化（25）
+### 技能与可视化（26）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -537,6 +537,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/janestreet/agent_skills">janestreet/agent_skills</a></summary>
 <p>Jane Street 内部导出的 agent 技能合集（MIT）：每个技能是一个带 SKILL.md 的目录，复制进 agent 的 skills 文件夹即可用，也可把正文粘进聊天当 system prompt。目前只有一个技能：socratic-tutor——把 LLM 变成严格的苏格拉底式家教：先诊断、再画 0–5 级技能地图，一次只问一个问题，间隔复习，最后考核。作者声明不接受改现有技能的 PR。20.3k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/stablyai/jstack">stablyai/jstack</a></summary>
+<p>UI 改动前后对比评审技能（JS，MIT）：agent 把改动前后的截图写成 review.json（id/area/type fix 或 polish/标题/说明/confidence 与 risk + 前后 PNG），再用自带 viewer（serve.mjs 或 serve.py）在本地起对比界面逐项审。Orca 开发时用的内部技能；SKILL.md 本身只有两步，干活的是 viewer/ 下的对比工具。20 stars，2026-12-18 刚建仓。</p>
 </details>
 
 ### 资源与收藏（22）

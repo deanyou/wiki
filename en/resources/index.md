@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (122 repositories)
+## GitHub Collection (123 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -413,7 +413,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Skills & Visualization (25)
+### Skills & Visualization (26)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></summary>
@@ -539,6 +539,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/janestreet/agent_skills">janestreet/agent_skills</a></summary>
 <p>Jane Street's internal agent skills, exported for public use (MIT). Each skill is a directory with a SKILL.md file: copy it into your agent's skills folder, or paste the text into a chat as a system prompt. Currently a single skill: socratic-tutor, which turns an LLM into a strict Socratic tutor — a diagnostic, a level 0–5 skill map, one question at a time, spaced review, and a final assessment. The authors do not accept PRs changing existing skills. 20.3k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/stablyai/jstack">stablyai/jstack</a></summary>
+<p>A skill for before-and-after UI review (JavaScript, MIT). The agent writes changed screenshots into review.json (id, area, type fix or polish, title, caption, confidence, risk, before and after PNGs), then starts the bundled viewer (serve.mjs or serve.py) to review each item in a local comparison UI. It is an internal skill from Orca development. The SKILL.md itself has only two steps; the viewer directory does the work. 20 stars, created 2026-12-18.</p>
 </details>
 
 ### Resources (22)
