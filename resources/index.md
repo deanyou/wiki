@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 124 个）
+## GitHub 仓库收藏（共 125 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -549,7 +549,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>UI 改动前后对比评审技能（JS，MIT）：agent 把改动前后的截图写成 review.json（id/area/type fix 或 polish/标题/说明/confidence 与 risk + 前后 PNG），再用自带 viewer（serve.mjs 或 serve.py）在本地起对比界面逐项审。Orca 开发时用的内部技能；SKILL.md 本身只有两步，干活的是 viewer/ 下的对比工具。20 stars，2026-12-18 刚建仓。</p>
 </details>
 
-### 资源与收藏（22）
+### 资源与收藏（23）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -659,6 +659,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/DeepCybo-PhysAI/360-JEPA">DeepCybo-PhysAI/360-JEPA</a></summary>
 <p>全景图上的 JEPA 表征学习（Python，MIT）：把相机倾斜造成的画面变化当作自监督信号，学生看遮住、旋转过的全景图，预测动量教师在另一视角下的表征（按射线对齐，无需深度估计），预测表征而非像素；附 360RepBench（14 条冻结表征评测）与 PanoEnhance-10K。极区分割 mIoU 由 19.72 升至 46.78。1.1k stars。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/datawhalechina/hello-agents">datawhalechina/hello-agents</a></summary>
+<p>Datawhale 系统性智能体学习教程《从零开始构建智能体》（Python，中文）：从基础理论到实际应用，讲 AI Native Agent 的核心原理、经典范式与多智能体构建，附动手实践与共创项目，在线阅读版在 hello-agents.datawhale.cc。约 9.1 万 stars，2025-09 建仓，仍在更新；未声明开源协议。</p>
 </details>
 
 ## 程序

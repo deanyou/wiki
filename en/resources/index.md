@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (124 repositories)
+## GitHub Collection (125 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -551,7 +551,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <p>A skill for before-and-after UI review (JavaScript, MIT). The agent writes changed screenshots into review.json (id, area, type fix or polish, title, caption, confidence, risk, before and after PNGs), then starts the bundled viewer (serve.mjs or serve.py) to review each item in a local comparison UI. It is an internal skill from Orca development. The SKILL.md itself has only two steps; the viewer directory does the work. 20 stars, created 2026-12-18.</p>
 </details>
 
-### Resources (22)
+### Resources (23)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/hehonghui/awesome-english-ebooks">hehonghui/awesome-english-ebooks</a></summary>
@@ -662,6 +662,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/DeepCybo-PhysAI/360-JEPA">DeepCybo-PhysAI/360-JEPA</a></summary>
 <p>JEPA representation learning on panoramic images (Python, MIT): it turns the change caused by tilting a panoramic camera into a self-supervised signal — a student sees a masked, rotated panorama and predicts the momentum teacher's representation of the same physical direction in another view (ray-aligned, no depth estimation), predicting representations rather than pixels. Ships 360RepBench (14 frozen-representation tracks) and PanoEnhance-10K. Polar-region segmentation mIoU rises from 19.72 to 46.78. 1.1k stars.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/datawhalechina/hello-agents">datawhalechina/hello-agents</a></summary>
+<p>Datawhale's systematic tutorial on building agents from scratch (Python, in Chinese). It covers the core principles, classic patterns, and multi-agent builds of AI-native agents, from basic theory to real applications, with hands-on practice and co-creation projects. An online reading version is at hello-agents.datawhale.cc. About 91k stars, created 2025-09, still updated; no open-source license is declared.</p>
 </details>
 
 ## Programs
