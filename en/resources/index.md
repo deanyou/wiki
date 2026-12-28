@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (126 repositories)
+## GitHub Collection (128 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -85,7 +85,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (67)
+### Agent Harnesses & Tooling (69)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -420,6 +420,16 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/yetone/alma">yetone/alma</a></summary>
 <p>An AI agent harness and the GUI client for herdr (Go, MIT). It shows every Claude Code, Codex, and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser, and local memory. It covers macOS, Windows, Linux, iPhone, and Android, with an end-to-end encrypted relay between phone and desktop. 821 stars, made public 2026-12-24, no formal release yet.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/fantasyxxj/aibutler">fantasyxxj/aibutler</a></summary>
+<p>An Electron desktop runtime that gives an AI a persistent persona: a proposition-level graph memory engine (hybrid recall, conflict arbitration, code anchors) plus engine-enforced memory governance (a correction-escalation gradient and a periodic "doctor" check). Apache-2.0, 23 stars, single author. Assessment: not worth adopting wholesale as a platform (claims unverified, duplicates the existing memory system), but three of its design ideas are worth borrowing for hub.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a></summary>
+<p>Ant Group's inclusionAI open-sourced long-horizon terminal coding agent (MIT, built on pi): it writes long-run discipline into deterministic code — degenerate-output detection and repair, fidelity-preserving compaction that never loses the task anchor, and an opt-in verification loop, all as built-in plugins on by default. v1.0.0, 99 stars. Caveat: no built-in permission system, so run it in a container or sandbox.</p>
 </details>
 
 

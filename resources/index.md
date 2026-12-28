@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 126 个）
+## GitHub 仓库收藏（共 128 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -83,7 +83,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（67）
+### Agent Harness 与工具链（69）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -418,6 +418,16 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/yetone/alma">yetone/alma</a></summary>
 <p>AI agent harness 与 herdr 的 GUI 客户端（Go，MIT）：把 Claude Code、Codex、pi agent 都显示为聊天，哪个需要你一目了然，手机上也能回；自带 agent 接各大模型商、skills、MCP、内置浏览器与本地记忆。覆盖 macOS、Windows、Linux、iPhone、Android，手机与桌面间走端到端加密中继。821 stars，2026-12-24 刚公开，尚无正式 release。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/fantasyxxj/aibutler">fantasyxxj/aibutler</a></summary>
+<p>给 AI 一个持久人格的 Electron 桌面运行时：命题级图记忆引擎（混合召回、冲突仲裁、代码锚点）+ 引擎层强制的记忆治理（纠错升级梯度、定期 doctor 检查）；Apache-2.0，23 stars，单作者。评估结论：不值得整体采用为平台（主张未验证、与现有记忆系统重复），但三处设计值得 hub 借鉴。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a></summary>
+<p>蚂蚁 inclusionAI 开源的长时程终端 coding agent（MIT，基于 pi 改造）：把长跑纪律写进确定性代码——退化输出自动检测修复、保真压缩（不丢任务锚点）、可选验证环，均为默认开启的内置插件；v1.0.0，99 stars。注意：无内置权限系统，须放容器/沙箱里跑。</p>
 </details>
 
 
