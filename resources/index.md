@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 128 个）
+## GitHub 仓库收藏（共 129 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -55,7 +55,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### IC · EDA（5）
+### IC · EDA（6）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/snu-mllab/Rule2DRC">snu-mllab/Rule2DRC</a></summary>
@@ -80,6 +80,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/das-dias/openiclib">das-dias/openiclib</a></summary>
 <p>开源集成电路库（Python，MIT）：可搜索的硅验证 IC 设计目录，覆盖 SKY130、IHP SG13G2、GF180 三个开源 PDK，自动从 GitHub/GitLab 发现并分类设计。3 stars，2026-05 建仓，最新提交 2026-07-07，之后无更新。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/zyc649/CoLayout">zyc649/CoLayout</a></summary>
+<p>人机协作的模拟版图辅助工具（Python，MIT）：轻量 Windows 画布 + 本机 HTTP Agent API，工程师主导布局分区与接口约束，Agent 在指定区域内完成模块与顶层连线，带基础规则检查、多步撤销，显式同步回 Virtuoso；不代替完整 LVS 与工艺签核。110 stars，2026-10 建仓，仍在更新。</p>
 </details>
 
 
