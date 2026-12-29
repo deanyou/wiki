@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (129 repositories)
+## GitHub Collection (130 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -57,7 +57,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### IC · EDA (6)
+### IC · EDA (7)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/snu-mllab/Rule2DRC">snu-mllab/Rule2DRC</a></summary>
@@ -87,6 +87,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/zyc649/CoLayout">zyc649/CoLayout</a></summary>
 <p>A human-in-the-loop analog layout assistant (Python, MIT). It pairs a lightweight Windows canvas with a local HTTP agent API: the engineer leads placement, zones, and interface constraints, while the agent routes modules and top-level wires inside the assigned zones, with basic rule checks, multi-step undo, and explicit sync back to Virtuoso. It does not replace full LVS or final signoff. 110 stars, created 2026-10, still updated.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/lamda-bbo/Agentic-EDA">lamda-bbo/Agentic-EDA</a></summary>
+<p>GPT-6.3-Astra writes a full-chip physical design tool from scratch (C++17, MIT). On seven RISC-V layouts at 45 nm and 7 nm, its PPA beats OpenROAD and a commercial flow. All 14 final layouts pass Double CEC with zero DRC and DRV violations. The release includes the reusable v5 toolchain (12,610 lines of C++), a 240-minute PnR operations manual (SKILL.md), an independent signoff backend, and JSON results. 128 stars, created 2026-12.</p>
 </details>
 
 
