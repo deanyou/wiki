@@ -18,7 +18,7 @@ A categorized collection of links to books, programs, and web pages. Add a link 
 - [GitHub stars](https://github.com/deanyou?tab=stars): repositories that I star in daily work, reviewed and organized on a regular cycle.
 - [AI Hero](https://www.aihero.dev/): Matt Pocock's AI engineering site. It packages a full engineering process as 27 free skills that install with one command (grill-with-docs, to-spec, implement, tdd, and more), plus articles and videos on LLM and agent engineering.
 
-## GitHub Collection (130 repositories)
+## GitHub Collection (131 repositories)
 
 The full list of repositories that I collect, grouped by category. The list grows with the collection. Descriptions are collapsed by default; click an entry to expand.
 
@@ -95,7 +95,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harnesses & Tooling (69)
+### Agent Harnesses & Tooling (70)
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -440,6 +440,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a></summary>
 <p>Ant Group's inclusionAI open-sourced long-horizon terminal coding agent (MIT, built on pi): it writes long-run discipline into deterministic code — degenerate-output detection and repair, fidelity-preserving compaction that never loses the task anchor, and an opt-in verification loop, all as built-in plugins on by default. v1.0.0, 99 stars. Caveat: no built-in permission system, so run it in a container or sandbox.</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ShintoKosei/apple-cross-action">ShintoKosei/apple-cross-action</a></summary>
+<p>Zero-Mac, zero-Xcode Apple toolchain for five OSes (Python, Apache-2.0): cross-compiles macOS, iOS/iPadOS, watchOS, tvOS and visionOS from Linux, Windows and WSL2, covers 13 languages, and adds pure-Rust code signing, DMG/IPA/PKG packaging and TestFlight upload. 236 stars, created Dec 2026, still updated.</p>
 </details>
 
 

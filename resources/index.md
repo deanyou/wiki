@@ -17,7 +17,7 @@ has_children: true
 - [GitHub 仓库收藏](https://github.com/deanyou?tab=stars)：平时随手 star 的仓库，定期整理成页。
 - [AI Hero](https://www.aihero.dev/)：Matt Pocock 的 AI 工程站，把一整套真实工程流程做成 27 个可一键安装的免费技能（grill-with-docs、to-spec、implement、tdd 等），另有 LLM 与 Agent 工程的文章和视频。
 
-## GitHub 仓库收藏（共 130 个）
+## GitHub 仓库收藏（共 131 个）
 
 平时收藏的 GitHub 仓库全量清单，按分类列出，随收藏持续更新。介绍默认折叠，点击条目展开。
 
@@ -93,7 +93,7 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 </details>
 
 
-### Agent Harness 与工具链（69）
+### Agent Harness 与工具链（70）
 
 <details class="repo-entry">
 <summary><a href="https://github.com/zai-org/ZCode">zai-org/ZCode</a></summary>
@@ -438,6 +438,11 @@ details.repo-entry p { margin: 0.25rem 0 0.7rem 1.1rem; }
 <details class="repo-entry">
 <summary><a href="https://github.com/inclusionAI/Ling-Harness">inclusionAI/Ling-Harness</a></summary>
 <p>蚂蚁 inclusionAI 开源的长时程终端 coding agent（MIT，基于 pi 改造）：把长跑纪律写进确定性代码——退化输出自动检测修复、保真压缩（不丢任务锚点）、可选验证环，均为默认开启的内置插件；v1.0.0，99 stars。注意：无内置权限系统，须放容器/沙箱里跑。</p>
+</details>
+
+<details class="repo-entry">
+<summary><a href="https://github.com/ShintoKosei/apple-cross-action">ShintoKosei/apple-cross-action</a></summary>
+<p>无 Mac、无 Xcode 的五系统苹果工具链（Python，Apache-2.0）：在 Linux、Windows、WSL2 上交叉编译 macOS、iOS/iPadOS、watchOS、tvOS、visionOS，支持 13 种语言，带纯 Rust 代码签名与 DMG/IPA/PKG 打包、TestFlight 上传。236 stars，2026-12 建仓，仍在更新。</p>
 </details>
 
 
